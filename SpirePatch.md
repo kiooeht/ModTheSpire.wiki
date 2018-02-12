@@ -116,7 +116,7 @@ public static ExprEditor Instrument()
 
 ## @ByRef
 
-ByRef allows you to receive parameters to your patch method by-reference. ByRef parameters are encapsulated inside a single element array.
+ByRef allows you to receive parameters to your patch method by-reference. ByRef parameters are encapsulated inside a single element array. ByRef works on [Prefix](#prefix) and [Insert](#insert) patches.
 
 ```Java
 // Parameter i is of type int, when using @ByRef, it is passed as int[]
