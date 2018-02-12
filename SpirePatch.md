@@ -13,7 +13,7 @@ ModTheSpire currently supports the follow patch types:
 * A patch class must be a __public static__ class.
 * A patch method must be a __public static__ method.
 * Use the `@SpirePatch` annotation on the patch class.
-* patch methods are passed all the arguments of the original method as well as the instance if original method is not static (instance first, then parameters).
+* Patch methods are passed all the arguments of the original method as well as the instance if original method is not static (instance first, then parameters).
 * You __cannot__ use a type you want to patch as a parameter type, doing so will render the type unpatchable and ModTheSpire will be unable to patch the game properly. Insteaad substitute `Object` as the parameter type and cast it inside the patch method if necessary.
 
 ```Java
