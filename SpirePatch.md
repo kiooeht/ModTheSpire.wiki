@@ -12,10 +12,19 @@ ModTheSpire currently supports the follow patch types:
 * A patch method must be a __public static__ method.
 * Use the `@SpirePatch` annotation on the patch class.
 * Patch methods are passed all the arguments of the original method as well as the instance if original method is not static (instance first, then parameters).
-* You __cannot__ use a type you want to patch as a parameter type, doing so will render the type unpatchable and ModTheSpire will be unable to patch the game properly. Insteaad substitute `Object` as the parameter type and cast it inside the patch method if necessary.
+* You __cannot__ use a type you want to patch as a parameter type, doing so will render the type unpatchable and ModTheSpire will be unable to patch the game properly. Instead substitute `Object` as the parameter type and cast it inside the patch method if necessary.
 
 ```Java
-public static void [PatchFunction](Object __obj_instance, [parameters]...) { ... }
+// By using AbstractPlayer as a parameter type, both your mod and any other mods loaded alongside
+// your mod become unable to patch AbstractPlayer and the game will crash before loading if any patches
+// to AbstractPlayer are applied
+public static void [PatchMethod](..., AbstractPlayer p, ...) { ... }
+// Instead substitute Object for any game types
+public static void [PatchMethod](..., Object p, ...) { ... }
+```
+
+```Java
+public static void [PatchMethod](Object __obj_instance, [parameters]...) { ... }
 ```
 
 ### @SpirePatch Parameters
