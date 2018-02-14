@@ -2,12 +2,17 @@ The `@SpireEnum` annotation allows a mod to add new values to existing enums in 
 
 This is done by marking any static field with the `@SpireEnum` annotation. The type of the field must be the enum type you want to add a value to and the field name will be the name of the new enum value.
 
+**Note:** A new enum value **cannot** be defined inside a class deriving from the class that defines the enum.
+
 ```Java
-public class ExampleCharacter extends AbstractPlayer
+public class Foo
 {
     @SpireEnum
     public static AbstractPlayer.PlayerClass EXAMPLE_CHARACTER;
+}
 
+public class ExampleCharacter extends AbstractPlayer
+{
     // ...
 
     static void foo(AbstractPlayer.PlayerClass playerClass)
@@ -25,7 +30,7 @@ public class ExampleCharacter extends AbstractPlayer
             case AbstractPlayer.PlayerClass.CROWBOT:
                 // ...
                 break;
-            case EXAMPLE_CHARACTER:
+            case Foo.EXAMPLE_CHARACTER:
                 // ...
                 break;
         }
