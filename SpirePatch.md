@@ -5,6 +5,8 @@ ModTheSpire currently supports the follow patch types:
 * [Postfix](#postfix)
 * [Insert](#insert)
 * [Instrument](#instrument)
+* [Replace](#replace)
+* [Raw](#raw)
 
 ## General Rules
 
@@ -44,6 +46,10 @@ public static class ExamplePatch
 	...
 }
 ```
+
+### Patching Order
+
+Patches are applied first in order of type, then in order of mod. Patch type is ordered: Insert, Instrument, Replace, Prefix, Postfix, Raw. This means all Insert patches will be applied before any Instrument patches are applied, and so on. If two or more mods are loaded and define patches of the same type, those patches will be loaded in the order the mods were ordered in the launcher. If a single mod defines multiple patches of the same type, they will be applied in an arbitrary order.
 
 ## Prefix
 
@@ -120,6 +126,40 @@ public static ExprEditor Instrument()
 	return new ExprEditor() {
 		...
 	};
+}
+```
+
+## Replace
+
+A Replace patch will completely replace a method with your own. None of the original method's code will be called, calling your replace patch's code instead.
+For example, the following patch will replace the method body of `CardLibary.getCardList`:
+
+```Java
+@SpirePatch(
+    cls="com.megacrit.cardcrawl.helpers.CardLibrary",
+    method="getCardList"
+)
+public class GetCardList
+{
+    public static Object Replace(Object objType)
+    {
+        ...
+    }
+}
+```
+
+**Note** Because of the order patches are applied, Replace patching a method will override any Insert or Instrument patches on the same method.
+
+## Raw
+
+Raw patches give you access to the underlying Javassist API to make lower-level changes. This gives you must more flexibility in the changes you can make.
+
+Raw patches are passed the `CtBehavior` object for the method you're patching. It is then up to you to use the Javassist API to make any changes you want. Starting places to learn Javassist: [CtBehavior](https://jboss-javassist.github.io/javassist/html/javassist/CtBehavior.html) and [Javassist tutorial](https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html#alter).
+
+```Java
+public static void Raw(CtBehavior ctMethodToPatch)
+{
+    ...
 }
 ```
 
