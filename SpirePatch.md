@@ -14,19 +14,9 @@ ModTheSpire currently supports the follow patch types:
 * A patch method must be a __public static__ method.
 * Use the `@SpirePatch` annotation on the patch class.
 * Patch methods are passed all the arguments of the original method as well as the instance if original method is not static (instance first, then parameters).
-* You __cannot__ use a type you want to patch as a parameter type, doing so will render the type unpatchable and ModTheSpire will be unable to patch the game properly. Instead substitute `Object` as the parameter type and cast it inside the patch method if necessary.
 
 ```Java
-// By using AbstractPlayer as a parameter type, both your mod and any other mods loaded alongside
-// your mod become unable to patch AbstractPlayer and the game will crash before loading if any patches
-// to AbstractPlayer are applied
-public static void [PatchMethod](..., AbstractPlayer p, ...) { ... }
-// Instead substitute Object for any game types
-public static void [PatchMethod](..., Object p, ...) { ... }
-```
-
-```Java
-public static void [PatchMethod](Object __obj_instance, [parameters]...) { ... }
+public static void [PatchMethod]([InstanceType] __instance, [parameters]...) { ... }
 ```
 
 ### @SpirePatch Parameters
@@ -58,7 +48,7 @@ Patches are applied first in order of type, then in order of mod. Patch type is 
 Prefix patching inserts a call to your `Prefix` method at the start of the method you are patching.
 
 ```Java
-public static void Prefix(Object __obj_instance)
+public static void Prefix(Ironclad __instance)
 {
 	...
 }
@@ -69,11 +59,11 @@ public static void Prefix(Object __obj_instance)
 Postfix patching inserts a call to your `Postfix` method at the end of the method you are patching. Postfix patches can also change the return value of the patched method. You can do this by adding a return value to your `Postfix` method. If you also add another parameter as the first parameter to your `Postfix` method of the same type as your `Postfix` returns, you will be passed the original return value of the patched method.
 
 ```Java
-public static void Postfix(Object __obj__instance)
+public static void Postfix(Ironclad __instance)
 // or
-public static Object Postfix(Object __result, Object __obj_instance)
+public static ArrayList<String> Postfix(ArrayList<String> __result, Ironclad __instance)
 {
-	((ArrayList<String>)__result).add("Example Card");
+	__result.add("Example Card");
 	return __result;
 }
 ```
@@ -109,7 +99,7 @@ Example, with `loc=121`:
 	rloc=4,
 	localvars={"example"}
 )
-public static void Insert(Object __obj_instance, String param1, String param2, int example)
+public static void Insert(Ironclad __instance, String param1, String param2, int example)
 {
 	...
 }
@@ -143,7 +133,7 @@ For example, the following patch will replace the method body of `CardLibary.get
 )
 public class GetCardList
 {
-    public static Object Replace(Object objType)
+    public static Object Replace(LibraryType type)
     {
         ...
     }
