@@ -27,7 +27,7 @@ SlayTheSpire/
 
 ## Writing Mods
 
-There are two ways to mod Slay the Spire using ModTheSpire: Replacing game files and patching.
+There are two ways to mod Slay the Spire using ModTheSpire: Replacing game files and patching. Patching is the preferred method.
 
 ## Replacing Game Files
 Replacing game files is the simpler way to mod, but any mods using this method are incompatible with any other mod and unable to be loaded at the same time as any other mod.
