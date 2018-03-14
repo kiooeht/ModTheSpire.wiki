@@ -1,11 +1,19 @@
 ## API Mods
-* https://github.com/t-larson/BaseMod
+### BaseMod
+https://github.com/t-larson/BaseMod
 
 ## New Characters
-* https://github.com/gskleres/FruityMod-StS
-* https://github.com/GraysonnG/BlackMageMod
-* https://github.com/ShikiSeiren/NecroMod
-* https://github.com/twanvl/sts-hybrid-character
+### The Seeker
+https://github.com/gskleres/FruityMod-StS
+
+### Black Mage
+https://github.com/GraysonnG/BlackMageMod
+
+### Necromancer
+https://github.com/ShikiSeiren/NecroMod
+
+### Hybrid Character
+https://github.com/twanvl/sts-hybrid-character
 
 ## Cards/Relics
 * https://github.com/cariehl/HexCores
@@ -13,8 +21,11 @@
 * https://github.com/AstroPenguin642/Replay-the-Spire
 
 ## Other
-* https://github.com/t-larson/ColoredMap
-* https://github.com/daviscook477/CustomClimb
+### Colored Map
+https://github.com/t-larson/ColoredMap
+
+### Custom Climb
+https://github.com/daviscook477/CustomClimb
 
 ## External Tools (not Mods)
 * https://github.com/Rodrive/sts-deckbuilder
