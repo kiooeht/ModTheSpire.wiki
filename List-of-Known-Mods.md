@@ -15,6 +15,9 @@ https://github.com/ShikiSeiren/NecroMod
 ### Hybrid Character
 https://github.com/twanvl/sts-hybrid-character
 
+### Juggernaut
+https://github.com/Paltorz/JuggerMod
+
 ## Cards/Relics
 * https://github.com/cariehl/HexCores
 * https://github.com/XBagon/XSpire
