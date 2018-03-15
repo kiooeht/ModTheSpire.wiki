@@ -7,7 +7,7 @@ To use ModTheSpire to play a mod
 1. Ensure you have [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) installed.
 1. [Download the latest release of ModTheSpire](https://github.com/kiooeht/ModTheSpire/releases/latest).
 1. Place `ModTheSpire.jar` inside your Slay the Spire installation directory. It should be alongside `desktop-1.0.jar`.
-    1. *Note: On Mac, there's no `desktop-1.0.jar` file in the installation directory. Still put `ModTheSpire.jar` there.*
+    1. *Note: On Mac, the installation directory is inside `SlayTheSpire.app`. Open it with Right-click -> Show Package Contents or Ctrl+left-click -> Show Package Contents. Place `ModTheSpire.jar` in `SlayTheSpire.app/Contents/Resources/`*
 1. Create a `mods` directory inside your Slay the Spire installation directory.
 1. Place any mods inside the `mods` directory.
 ```
