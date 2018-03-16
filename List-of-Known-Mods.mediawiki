@@ -25,6 +25,8 @@ https://github.com/XBagon/XSpire
 
 https://github.com/AstroPenguin642/Replay-the-Spire
 
+https://github.com/twanvl/sts-synergy-relic
+
 == Other ==
 === Colored Map ===
 https://github.com/t-larson/ColoredMap
