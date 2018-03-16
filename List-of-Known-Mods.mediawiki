@@ -1,6 +1,6 @@
 == API Mods ==
 === BaseMod ===
-https://github.com/t-larson/BaseMod
+https://github.com/daviscook477/BaseMod
 
 == New Characters ==
 === The Seeker ===
