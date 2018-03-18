@@ -22,8 +22,10 @@ https://github.com/Paltorz/JuggerMod
 https://github.com/cariehl/HexCores
 
 https://github.com/XBagon/XSpire
+''Note: Very out of date, doesn't work.''
 
 https://github.com/AstroPenguin642/Replay-the-Spire
+''Note: Not compatible with other mods.''
 
 https://github.com/twanvl/sts-synergy-relic
 
