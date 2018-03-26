@@ -1,13 +1,14 @@
 == API Mods ==
 === BaseMod ===
 https://github.com/daviscook477/BaseMod/releases
-* Slay the Spire mod which provides a modding API and a dev console
+
+Slay the Spire mod which provides a modding API and a dev console.
 
 == New Characters ==
 === The Seeker ===
 https://github.com/gskleres/FruityMod-StS/releases
-* Fruity Mod for Slay The Spire
-* Fruity Mod for Slay The Spire adds an entirely new character class, The Seeker, and a new set of 75 cards for him to use. The Seeker is a purple colored combination mage/astronomer that uses power from the Astral Plane to cast his spells upon himself and his enemies.
+
+Fruity Mod for Slay the Spire adds an entirely new character class, The Seeker, and a new set of 75 cards for him to use. The Seeker is a purple colored combination mage/astronomer that uses power from the Astral Plane to cast his spells upon himself and his enemies.
 
 === Black Mage ===
 https://github.com/GraysonnG/BlackMageMod/releases
@@ -43,7 +44,8 @@ https://github.com/t-larson/ColoredMap/releases
 
 === Custom Climb ===
 https://github.com/daviscook477/CustomClimb/releases
-* Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
+
+Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
 
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
