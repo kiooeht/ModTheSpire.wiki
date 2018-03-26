@@ -18,6 +18,9 @@ https://github.com/twanvl/sts-hybrid-character
 === Juggernaut ===
 https://github.com/Paltorz/JuggerMod
 
+=== The Valiant ===
+https://github.com/ArchSinccubus/ModTheSpireCharacterProject
+
 == Cards/Relics ==
 https://github.com/cariehl/HexCores
 
