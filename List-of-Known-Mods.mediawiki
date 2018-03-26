@@ -20,6 +20,9 @@ https://github.com/ShikiSeiren/NecroMod/releases
 https://github.com/twanvl/sts-hybrid-character/releases
 
 === Juggernaut ===
+A heavily armored brute, as adept at dealing fearsome blows as he is at taking them. 
+His reckless temperament causes him to act without fear of consequences.
+Themes: Plated Armor, Strength, Draw-Reduction, Negative Dexterity, Confusion, Overflow.
 https://github.com/Paltorz/JuggerMod/releases
 
 === The Valiant ===
