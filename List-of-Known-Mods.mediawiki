@@ -1,45 +1,45 @@
 == API Mods ==
 === BaseMod ===
-https://github.com/daviscook477/BaseMod
+https://github.com/daviscook477/BaseMod/releases
 
 == New Characters ==
 === The Seeker ===
-https://github.com/gskleres/FruityMod-StS
+https://github.com/gskleres/FruityMod-StS/releases
 
 === Black Mage ===
-https://github.com/GraysonnG/BlackMageMod
+https://github.com/GraysonnG/BlackMageMod/releases
 
 === Necromancer ===
-https://github.com/ShikiSeiren/NecroMod
+https://github.com/ShikiSeiren/NecroMod/releases
 
 === Hybrid Character ===
-https://github.com/twanvl/sts-hybrid-character
+https://github.com/twanvl/sts-hybrid-character/releases
 
 === Juggernaut ===
-https://github.com/Paltorz/JuggerMod
+https://github.com/Paltorz/JuggerMod/releases
 
 === The Valiant ===
-https://github.com/ArchSinccubus/ModTheSpireCharacterProject
+https://github.com/ArchSinccubus/ModTheSpireCharacterProject/releases
 
 == Cards/Relics ==
-https://github.com/cariehl/HexCores
+https://github.com/cariehl/HexCores/releases
 
-https://github.com/XBagon/XSpire
+https://github.com/XBagon/XSpire/releases
 ''Note: Very out of date, doesn't work.''
 
-https://github.com/AstroPenguin642/Replay-the-Spire
+https://github.com/AstroPenguin642/Replay-the-Spire/releases
 ''Note: Not compatible with other mods.''
 
-https://github.com/twanvl/sts-synergy-relic
+https://github.com/twanvl/sts-synergy-relic/releases
 
 == Other ==
 === Colored Map ===
-https://github.com/t-larson/ColoredMap
+https://github.com/t-larson/ColoredMap/releases
 
 === Custom Climb ===
-https://github.com/daviscook477/CustomClimb
+https://github.com/daviscook477/CustomClimb/releases
 
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
-https://github.com/karakasis/STS_AutoRoute
+https://github.com/karakasis/STS_AutoRoute/releases
