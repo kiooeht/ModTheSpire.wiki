@@ -12,6 +12,7 @@ Fruity Mod for Slay the Spire adds an entirely new character class, The Seeker, 
 
 === Black Mage ===
 https://github.com/GraysonnG/BlackMageMod/releases
+A character based on the Final Fantasy XIV Black Mage, for now there are not many cards, but it is planned for there to be plenty of cards to choose from, custom ? events and some unique mechanics.
 
 === Necromancer ===
 https://github.com/ShikiSeiren/NecroMod/releases
