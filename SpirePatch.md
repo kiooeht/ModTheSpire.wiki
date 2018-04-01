@@ -85,8 +85,21 @@ Example, with `loc=121`:
 122:  System.out.println("A");
 ```
 
-* __loc__ Defines the absolute line number to insert at, absolute to the file.
+If you want the same patch to be inserted at multiple places you have the option of specifying `locs` or `rlocs` which are arrays of line numbers that your patch will inserted at. Example with `locs = {121, 123}`. If you specify `locs` or `rlocs` you _do not_ have to specify `loc` or `rloc`.
+
+```Java
+120:  System.out.println("A");
+      // Code inserted here
+121:  System.out.println("A");
+122:  System.out.println("A");
+			// Code **also** inserted here
+123:  System.out.println("A");
+```
+
+* __loc__ Defines the absolute line number to insert at, absolute to the start of the file.
 * __rloc__ Defines the line number to insert at, relative to the start of the method to be patched.
+* __locs__ Defines an additional array of line numbers to insert at, absolute to the start of the file.
+* __rlocs__ Defines an additional array of line numbers to insert at, relative to the start of the method to be patched.
 * __localvars__ Used to capture any local variables and pass them to the patch method. Captured variables are passed as arguments, appearing the in parameter list after the original method's parameters.
 
 ```Java
@@ -104,6 +117,50 @@ public static void Insert(Ironclad __instance, String param1, String param2, int
 	...
 }
 ```
+
+### Locator
+
+Since Slay The Spire is on a weekly update schedule, line numbers are subject to a lot of change. As such `rloc` is almost always preferable to `loc` since it is resilient to other areas of the file being patched changing. However, if you want a patch that is even more resilient to the weekly patches than `rloc`, you can use a `Locator`. A `Locator` is a function that is passed the raw `CtBehavior` from the Javassist API for the method your @SpireInsertPatch is patching. The `Locator` returns an array of line numbers that indicate where the patch should be applied. When using a `Locator` you _should not_ specify `loc`, `rloc`, `locs`, or `rlocs` on your @SpireInsertPatch because the `Locator` will handle finding the line number.
+
+The reason why `Locator` is preferable to `rloc` is because it can patch based on the _game logic_. For example, the fact that the game creates a `new AbstractDungeon` to start the game isn't likely to change ever, _however_, the location of the line where the game creates the `new AbstractDungeon` could change if the developers make some unrelated changes to the calling method. This change by the devs shouldn't prevent the patch from working but if the patch was done with `rloc` is very likely to fail now. Instead, with a `Locator` you can explicitly specify that you want to patch the line before the creation of `new AbstractDungeon` so no matter where that line changes to, the patch will always find it.
+
+ModTheSpire provides an API that can assist you in finding the lines that match your expected location. The `LineFinder` provides two methods `findInOrder` and `findAllInOrder` that can be used to find the _first_ or find _all_ the lines matching a description specified by a `List<Matcher> expectedMatches` and `Matcher finalMatch`. This uses the `Matcher` type which is a simple way to express that you want to for example match a `new` declaration or a method call. Example for finding the line at which the `end` method is called on the `SpireBatch` in the `render` method on `CardCrawlGame`.
+
+```Java
+@SpirePatch(cls="com.megacrit.cardcrawl.core.CardCrawlGame", method="render")
+public class PostRenderHook {
+
+	@SpireInsertPatch(localvars={"sb"})
+  public static void Insert(Object __obj_instance, SpriteBatch sb) {
+    // draw things right before the SpriteBatch has `end` called
+  }
+
+	public static class Locator extends SpireInsertLocator {
+		// the corresponding Locator for the @SpireInsertPatch - when @SpireInsertPatch is
+		// used, ModTheSpire automatically looks for a corresponding `public static int[] Locator` method
+		// on the same object to use as the Locator. When Locator is not specified, ModTheSpire uses the default
+		// behavior for the @SpireInsertPatch
+		public static int[] Locator(CtBehavior ctMethodToPatch) throws CannotCompileException, PatchingException {
+			// finalMatcher is the line that we want to insert our patch before -
+			// in this example we are using a `MethodCallMatcher` which is a type
+			// of matcher that matches a method call based on the type of the calling
+			// object and the name of the method being called. Here you can see that
+			// we're expecting the `end` method to be called on a `SpireBatch`
+			Matcher finalMatcher = new Matcher.MethodCallMatcher(
+					SpriteBatch.class.getName(), "end");
+	
+			// the `new ArrayList<Matcher>()` specifies the prerequisites before the line can be matched -
+			// the LineFinder will search for all the prerequisites in order before it will match the finalMatcher -
+			// since we didn't specify any prerequisites here, the LineFinder will simply find the first expression
+			// that matches the finalMatcher.
+			return LineFinder.findInOrder(ctMethodToPatch, new ArrayList<Matcher>(), finalMatcher);
+		}
+	}
+
+}
+```
+
+If you want to write your own line finders to find more specific scenarios, like for example to find the last time a method is called, take a look at the `com.evacipated.cardcrawl.modthespire.finders.MatchFinderExprEditor` API and look at the sample implementations of `InOrderFinder` and `InOrderMultiFinder` here on Github.
 
 ## Instrument
 
