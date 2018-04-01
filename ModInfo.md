@@ -1,3 +1,34 @@
+## The `ModTheSpire.json` file ##
+By including a file named `ModTheSpire.json` at the root of a mod's .jar file, the mod can tell ModTheSpire some information about itself:
+
+| Property | Type | Default | Description |
+| -------: | :--: | :-----: | ----------- |
+| modid | string | required | The unique ID string for this mod. |
+| name | string | required | The user-friendly name of this mod. |
+| description | string | `""` | A description of this mod. |
+| version | string | `""` | The version of the mod. |
+| sts_version | string | `""` | The exact Slay the Spire version this mod supports. |
+| mts_version | string | `""` | The minimum ModTheSpire version this mod requires. |
+| author_list | [string] | `[]` | A list of authors to this mod. |
+| credits | string | `""` | A string containing any acknowledgements you want to mention. |
+| dependencies | [string] | `[]` | A list of modids. All of the listed mods will load *before* this one. If one is missing, the game will crash. |
+
+Example file:
+```
+{
+  "modid": "example",
+  "name": "Example Mod",
+  "author_list": ["kiooeht"],
+  "description": "An example mod to be an example.",
+  "version": "0.1",
+  "sts_version": "03-29-2018",
+  "mts_version": "2.6.0"
+}
+```
+
+## Old Format, DO NOT USE ##
+This old mod info format exists for legacy and backward compatibility reasons.
+
 By including a file named `ModTheSpire.config` at the root of a mod's .jar file, the mod can tell ModTheSpire some information about itself:
 
 * **name** Specify the name to be displayed in game (in the mod list and credits).
