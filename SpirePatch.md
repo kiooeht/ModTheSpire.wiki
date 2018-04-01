@@ -130,32 +130,32 @@ ModTheSpire provides an API that can assist you in finding the lines that match 
 @SpirePatch(cls="com.megacrit.cardcrawl.core.CardCrawlGame", method="render")
 public class PostRenderHook {
 
-	@SpireInsertPatch(localvars={"sb"})
+  @SpireInsertPatch(localvars={"sb"})
   public static void Insert(Object __obj_instance, SpriteBatch sb) {
     // draw things right before the SpriteBatch has `end` called
   }
 
-	public static class Locator extends SpireInsertLocator {
-		// the corresponding Locator for the @SpireInsertPatch - when @SpireInsertPatch is
-		// used, ModTheSpire automatically looks for a corresponding `public static int[] Locator` method
-		// on the same object to use as the Locator. When Locator is not specified, ModTheSpire uses the default
-		// behavior for the @SpireInsertPatch
-		public static int[] Locator(CtBehavior ctMethodToPatch) throws CannotCompileException, PatchingException {
-			// finalMatcher is the line that we want to insert our patch before -
-			// in this example we are using a `MethodCallMatcher` which is a type
-			// of matcher that matches a method call based on the type of the calling
-			// object and the name of the method being called. Here you can see that
-			// we're expecting the `end` method to be called on a `SpireBatch`
-			Matcher finalMatcher = new Matcher.MethodCallMatcher(
-					SpriteBatch.class.getName(), "end");
-	
-			// the `new ArrayList<Matcher>()` specifies the prerequisites before the line can be matched -
-			// the LineFinder will search for all the prerequisites in order before it will match the finalMatcher -
-			// since we didn't specify any prerequisites here, the LineFinder will simply find the first expression
-			// that matches the finalMatcher.
-			return LineFinder.findInOrder(ctMethodToPatch, new ArrayList<Matcher>(), finalMatcher);
-		}
-	}
+  public static class Locator extends SpireInsertLocator {
+    // the corresponding Locator for the @SpireInsertPatch - when @SpireInsertPatch is
+    // used, ModTheSpire automatically looks for a corresponding `public static int[] Locator` method
+    // on the same object to use as the Locator. When Locator is not specified, ModTheSpire uses the default
+    // behavior for the @SpireInsertPatch
+    public static int[] Locator(CtBehavior ctMethodToPatch) throws CannotCompileException, PatchingException {
+      // finalMatcher is the line that we want to insert our patch before -
+      // in this example we are using a `MethodCallMatcher` which is a type
+      // of matcher that matches a method call based on the type of the calling
+      // object and the name of the method being called. Here you can see that
+      // we're expecting the `end` method to be called on a `SpireBatch`
+      Matcher finalMatcher = new Matcher.MethodCallMatcher(
+          SpriteBatch.class.getName(), "end");
+
+      // the `new ArrayList<Matcher>()` specifies the prerequisites before the line can be matched -
+      // the LineFinder will search for all the prerequisites in order before it will match the finalMatcher -
+      // since we didn't specify any prerequisites here, the LineFinder will simply find the first expression
+      // that matches the finalMatcher.
+      return LineFinder.findInOrder(ctMethodToPatch, new ArrayList<Matcher>(), finalMatcher);
+    }
+  }
 
 }
 ```
