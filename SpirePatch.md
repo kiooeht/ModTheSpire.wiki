@@ -135,12 +135,13 @@ public class PostRenderHook {
     // draw things right before the SpriteBatch has `end` called
   }
 
+  // ModTheSpire searches for a nested class that extends SpireInsertLocator
+  // This class will be the Locator for the @SpireInsertPatch
+  // When a Locator is not specified, ModTheSpire uses the default behavior for the @SpireInsertPatch
   public static class Locator extends SpireInsertLocator {
-    // the corresponding Locator for the @SpireInsertPatch - when @SpireInsertPatch is
-    // used, ModTheSpire automatically looks for a corresponding `public static int[] Locator` method
-    // on the same object to use as the Locator. When Locator is not specified, ModTheSpire uses the default
-    // behavior for the @SpireInsertPatch
-    public static int[] Locator(CtBehavior ctMethodToPatch) throws CannotCompileException, PatchingException {
+    // This is the abstract method from SpireInsertLocator that will be used to find the line
+    // numbers you want this patch inserted at
+    public int[] Locate(CtBehavior ctMethodToPatch) throws CannotCompileException, PatchingException {
       // finalMatcher is the line that we want to insert our patch before -
       // in this example we are using a `MethodCallMatcher` which is a type
       // of matcher that matches a method call based on the type of the calling
