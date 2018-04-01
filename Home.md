@@ -2,12 +2,14 @@ ModTheSpire is a tool to load external mods for Slay the Spire without modifying
 
 ## Playing Mods
 
-To use ModTheSpire to play a mod
+To use ModTheSpire to play a mod:
 
-1. Ensure you have [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) installed.
 1. [Download the latest release of ModTheSpire](https://github.com/kiooeht/ModTheSpire/releases/latest).
 1. Place `ModTheSpire.jar` inside your Slay the Spire installation directory. It should be alongside `desktop-1.0.jar`.
     1. *Note: On Mac, the installation directory is inside `SlayTheSpire.app`. Open it with Right-click -> Show Package Contents or Ctrl+left-click -> Show Package Contents. Place `ModTheSpire.jar` in `SlayTheSpire.app/Contents/Resources/`*
+1. Place the helper script inside your Slay the Spire installation directory.
+    * For Windows, copy `MTS.cmd` to your Slay the Spire install directory.
+    * For Linux, copy `MTS.sh` to your Slay the Spire install directory and make it executable.
 1. Create a `mods` directory inside your Slay the Spire installation directory.
 1. Place any mods inside the `mods` directory.
 ```
@@ -19,7 +21,10 @@ SlayTheSpire/
     ModTheSpire.jar
     ...
 ```
-6. Run `ModTheSpire.jar` with Java 8.
+6. Run `ModTheSpire.jar`.
+    * For Windows, run `MTS.cmd`.
+    * For Linux, run `MTS.sh`.
+    * Or run `ModTheSpire.jar` with Java 8.
 1. (Optional) Run ModTheSpire through `SlayTheSpire.exe`.
     1. Rename `desktop-1.0.jar` to `SlayTheSpire.jar`.
     1. Rename `ModTheSpire.jar` to `desktop-1.0.jar`.
