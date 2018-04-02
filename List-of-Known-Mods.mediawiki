@@ -40,7 +40,6 @@ https://github.com/XBagon/XSpire/releases
 ''Note: Very out of date, doesn't work.''
 
 https://github.com/AstroPenguin642/Replay-the-Spire/releases
-''Note: Not compatible with other mods.''
 
 https://github.com/twanvl/sts-synergy-relic/releases
 
