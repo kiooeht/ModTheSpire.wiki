@@ -12,6 +12,7 @@ By including a file named `ModTheSpire.json` at the root of a mod's .jar file, t
 | author_list | [string] | `[]` | A list of authors to this mod. |
 | credits | string | `""` | A string containing any acknowledgements you want to mention. |
 | dependencies | [string] | `[]` | A list of modids. All of the listed mods will load *before* this one. If one is missing, the game will crash. |
+| update_json | string | `""` | The URL to a version JSON. *Currently unimplemented.* |
 
 Example file:
 ```
