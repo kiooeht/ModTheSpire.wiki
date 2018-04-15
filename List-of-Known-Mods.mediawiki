@@ -33,6 +33,9 @@ https://github.com/ArchSinccubus/ModTheSpireCharacterProject/releases
 The Valiant is a new class, featuring 75 cards and 9 relics, some with a full set of 5 levels of unlocks. The Valiant encourages players to take big risks, reap big rewards, and do whatever it takes to win.
 Themes: Life Loss. Life gain. Cards that cost 3 or more. Smiting enemies (Extra damage with having a certain debuff.) HP amount matters.
 
+=== The Witch ===
+https://github.com/gygrazok/witchmod/releases
+
 == Cards/Relics ==
 https://github.com/cariehl/HexCores/releases
 
