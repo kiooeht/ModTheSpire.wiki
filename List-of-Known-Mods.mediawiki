@@ -35,6 +35,7 @@ Themes: Life Loss. Life gain. Cards that cost 3 or more. Smiting enemies (Extra 
 
 === The Witch ===
 https://github.com/gygrazok/witchmod/releases
+The Witch mod features 75+ new cards and 3 new relics. Her main theme is **Curses**: her starting relic (Black Cat) adds a temporary random curse to the draw pile at the beginning of each combat, but grants 1 energy everytime you draw a curse. 
 
 == Cards/Relics ==
 https://github.com/cariehl/HexCores/releases
