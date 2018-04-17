@@ -38,6 +38,9 @@ https://github.com/gygrazok/witchmod/releases
 
 The Witch mod features 75+ new cards and 3 new relics. Her main theme is Curses: her starting relic (Black Cat) adds a temporary random curse to the draw pile at the beginning of each combat, but grants 1 energy everytime you draw a curse. 
 
+=== The Construct ===
+https://github.com/Moocowsgomoo/StS-ConstructMod/releases
+
 == Cards/Relics ==
 https://github.com/cariehl/HexCores/releases
 
