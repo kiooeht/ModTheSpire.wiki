@@ -56,6 +56,11 @@ https://github.com/twanvl/sts-synergy-relic/releases
 https://github.com/twanvl/sts-custom-cards/releases
 
 == Other ==
+=== Beta Mode ===
+https://github.com/timeracers/BetaMode/releases
+
+This mod makes the game run in the beta configuration so you don't have to uninstall/reinstall to switch between beta and release configuration.
+
 === Colored Map ===
 https://github.com/t-larson/ColoredMap/releases
 
