@@ -69,6 +69,11 @@ https://github.com/daviscook477/CustomClimb/releases
 
 Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
 
+=== Always Whale ===
+https://github.com/Modernkennnern/STS_AlwaysWhale/releases
+
+Removes the prerequisite for getting Neow's Blessing, allowing you to restart runs more easily.
+
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
