@@ -74,6 +74,11 @@ https://github.com/Modernkennnern/STS_AlwaysWhale/releases
 
 Removes the prerequisite for getting Neow's Blessing, allowing you to restart runs more easily.
 
+=== BetterRewards ===
+https://github.com/Skrelpoid/BetterRewardsMod/releases
+
+Adds option to get rewards based on score to Neow
+
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
