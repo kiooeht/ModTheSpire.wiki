@@ -87,15 +87,17 @@ Example, with `loc=121`:
 
 If you use `rloc` there are a few things to keep in mind. First of all, only the body of a given method counts. Also, `rloc` starts counting from 0, where a patch with `rloc=0` would be inserted before the first line that is non-empty. This means that empty lines or comments at the beginning of the method body are skipped. Note however, that comments and empty lines are not skipped after the first non-empty line.
 
-Example, with `rloc=2`:
+Example:
 
 ```Java
 118:  public void print() {
 119:
-120:    System.out.println("A"); // rloc=0 would insert a patch BEFORE A is printed
+        // rloc=0 would insert a patch here
+120:    System.out.println("A");
 121:
-        // Code inserted here
+        // rloc=2 would insert a patch here
 122:    System.out.println("B");
+        // rloc=3 would insert a patch here
 123:  }
 ```
 
@@ -104,8 +106,10 @@ Be aware that the first non-empty line can be on the same line as the method hea
 Example:
 
 ```Java
-118:  public void print() { /* Patch with rloc=0 inserted her */ System.out.println("A");
+118:  public void print() { /* rloc=0 would insert a patch here */ System.out.println("A");
 119:    System.out.println("B");
+        // rloc=2 would insert a patch here
+120:    System.out.println("C"); 
 121:  }
 ```
 
