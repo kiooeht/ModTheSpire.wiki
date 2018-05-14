@@ -85,23 +85,22 @@ Example, with `loc=121`:
 122:  System.out.println("A");
 ```
 
-If you use `rloc` there are a few things to keep in mind. First of all, only the body of a given method counts. Also, `rloc` starts counting from 0, where a patch with `rloc=0` would be inserted before the first line that is non-empty. This means that empty lines or comments at the beginning of the method body are skipped. Note however, that comments and empty lines are not skipped after the first non-empty line.
+If you use `rloc` there are a few things to keep in mind. A patch with `rloc=0` inserts before the first line with a debug line number in the body of the method you are patching. So, to get a `rloc` line number you can simply subtract the debug line number that would get `rloc=0` from the debug line number of the position you want to insert at.
 
-Example:
+Example (122 - 120 = `rloc=2`):
 
 ```Java
-118:  public void print() {
-119:
+      public void print() {
+
         // rloc=0 would insert a patch here
 120:    System.out.println("A");
-121:
+
         // rloc=2 would insert a patch here
 122:    System.out.println("B");
-        // rloc=3 would insert a patch here
-123:  }
+      }
 ```
 
-Be aware that the first non-empty line can be on the same line as the method header
+Be aware that the first non-empty line can be on the same line as the method header.
 
 Example:
 
@@ -110,7 +109,7 @@ Example:
 119:    System.out.println("B");
         // rloc=2 would insert a patch here
 120:    System.out.println("C"); 
-121:  }
+      }
 ```
 
 If you want the same patch to be inserted at multiple places you have the option of specifying `locs` or `rlocs` which are arrays of line numbers that your patch will inserted at. Example with `locs = {121, 123}`. If you specify `locs` or `rlocs` you _do not_ have to specify `loc` or `rloc`.
