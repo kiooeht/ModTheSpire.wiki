@@ -91,24 +91,11 @@ Example (122 - 120 = `rloc=2`):
 
 ```Java
       public void print() {
-
         // rloc=0 would insert a patch here
 120:    System.out.println("A");
 
         // rloc=2 would insert a patch here
 122:    System.out.println("B");
-      }
-```
-
-Be aware that the first non-empty line can be on the same line as the method header.
-
-Example:
-
-```Java
-118:  public void print() { /* rloc=0 would insert a patch here */ System.out.println("A");
-119:    System.out.println("B");
-        // rloc=2 would insert a patch here
-120:    System.out.println("C"); 
       }
 ```
 
