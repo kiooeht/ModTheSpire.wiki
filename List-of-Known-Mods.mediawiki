@@ -43,6 +43,12 @@ https://github.com/Moocowsgomoo/StS-ConstructMod/releases
 
 The Construct is a new class that adds 50+ new cards. It is a mix of the many robotic enemies you'll find in the Spire, and uses familiar abilities like Mode Shift, supporting Orbs, and of course the Hyper Beam. Its main strength is adaptability; the new Cycle keyword gives you some control over the composition of your hand at any given time, and your starter Mode Shift cards allow you to switch between attack and defense on the fly.
 
+=== Mad Scientist ===
+https://github.com/twanvl/sts-mad-science-mod/releases
+
+The Mad Science mod adds 75 new cards, and a new character called the Mad Scientist.
+The Mad Scientist uses small trinkets and powerful attacks that need Fuel. There are cards that offer choices when played, and that have effects when drawn.
+
 == Cards/Relics ==
 https://github.com/cariehl/HexCores/releases
 
@@ -78,6 +84,11 @@ Removes the prerequisite for getting Neow's Blessing, allowing you to restart ru
 https://github.com/Skrelpoid/BetterRewardsMod/releases
 
 Adds option to get rewards based on score to Neow
+
+=== Exporter ===
+https://github.com/twanvl/sts-exporter/releases
+
+A simple mod that exports all cards and enemies, including those added by other mods. The export is in HTML format and includes rendered card images.
 
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
