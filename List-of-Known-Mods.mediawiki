@@ -90,6 +90,11 @@ https://github.com/twanvl/sts-exporter/releases
 
 A simple mod that exports all cards and enemies, including those added by other mods. The export is in HTML format and includes rendered card images.
 
+=== SuperFastMode ===
+https://github.com/Skrelpoid/SuperFastMode/releases
+
+Speeds up the game while leaving animations pretty
+
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
