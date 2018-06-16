@@ -95,6 +95,11 @@ https://github.com/Skrelpoid/SuperFastMode/releases
 
 Speeds up the game while leaving animations pretty
 
+=== CageTheSpire ===
+https://github.com/alexdriedger/CageTheSpire
+
+Adds more Nicolas Cage to the game
+
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
