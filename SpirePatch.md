@@ -23,8 +23,8 @@ public static void [PatchMethod]([InstanceType] __instance, [parameters]...) { .
 
 * __cls__ Defines the class that contains the method to be patched. Must be the complete class path and class name.
 * __method__ Defines the method to be patched.
-  * Use `"ctor"` to target a constructor.
-  * Use `"<staticinit>"` to target a static initializer.
+  * Use `SpirePatch.CONSTRUCTOR` to target a constructor.
+  * Use `SpirePatch.STATICINITIALIZER` to target a static initializer.
 * __paramtypes__ Defines the parameter types of the method to be patched (only necessary if multiple methods with the same name exist). Type names must be complete class path and class name.
 
 ```Java
