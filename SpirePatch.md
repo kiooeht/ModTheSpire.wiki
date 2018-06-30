@@ -1,4 +1,4 @@
-SpirePatch allows mods to patch their own code into Slay The Spire. When loading a mod, ModTheSpire searches through ever class in the mod for any that have the `SpirePatch` annotation. For each method you want to patch with your mod, you must create a new class and annotate it with `SpirePatch`.
+SpirePatch allows mods to patch their own code into Slay The Spire. When loading a mod, ModTheSpire searches through every class in the mod for any that have the `SpirePatch` annotation. For each method you want to patch with your mod, you must create a new class and annotate it with `SpirePatch`.
 
 ModTheSpire currently supports the follow patch types:
 * [Prefix](#prefix)
