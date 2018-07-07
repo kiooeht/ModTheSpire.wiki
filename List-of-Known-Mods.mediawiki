@@ -41,7 +41,7 @@ The Witch mod features 75+ new cards and 3 new relics. Her main theme is Curses:
 === The Construct ===
 https://github.com/Moocowsgomoo/StS-ConstructMod/releases
 
-The Construct is a new class that adds 50+ new cards. It is a mix of the many robotic enemies you'll find in the Spire, and uses familiar abilities like Mode Shift, supporting Orbs, and of course the Hyper Beam. Its main strength is adaptability; the new Cycle keyword gives you some control over the composition of your hand at any given time, and your starter Mode Shift cards allow you to switch between attack and defense on the fly.
+The Construct is a new class that adds 75 new cards and 8 new relics. It is a mix of the many robotic enemies you'll find in the Spire, and uses familiar abilities like Mode Shift, supporting Cores, and of course the Hyper Beam. Its main strength is adaptability; the new Cycle keyword gives you some control over the composition of your hand at any given time, and your starter Mode Shift cards allow you to switch between attack and defense on the fly.
 
 === Mad Scientist ===
 https://github.com/twanvl/sts-mad-science-mod/releases
