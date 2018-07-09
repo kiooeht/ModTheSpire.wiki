@@ -70,6 +70,8 @@ This mod makes the game run in the beta configuration so you don't have to unins
 === Colored Map ===
 https://github.com/timeracers/ColoredMap/releases
 
+This mod allows you to configure the color of the map icons and their outline colors.
+
 === Custom Climb ===
 https://github.com/daviscook477/CustomClimb/releases
 
