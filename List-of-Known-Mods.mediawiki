@@ -49,13 +49,24 @@ https://github.com/twanvl/sts-mad-science-mod/releases
 The Mad Science mod adds 75 new cards, and a new character called the Mad Scientist.
 The Mad Scientist uses small trinkets and powerful attacks that need Fuel. There are cards that offer choices when played, and that have effects when drawn.
 
+=== The Servant ===
+https://github.com/lionpkqq/StS-BlackRuseMod
+
+The Servant is inspired by Sakuya Izayoi (十六夜 咲夜), a female character appears in Touhou games. She is able to control the flow of time and uses throwing-knives as her primary weapons.
+
 == Cards/Relics ==
 https://github.com/cariehl/HexCores/releases
 
 https://github.com/XBagon/XSpire/releases
 ''Note: Very out of date, doesn't work.''
 
+=== Replay The Spire ===
 https://github.com/AstroPenguin642/Replay-the-Spire/releases
+
+=== Infinite Spire ===
+https://github.com/GraysonnG/InfiniteSpire/releases
+
+A mod for Slay the Spire that adds the ability to climb forever and adds a perk tree.
 
 https://github.com/twanvl/sts-synergy-relic/releases
 
@@ -91,11 +102,6 @@ Adds option to get rewards based on score to Neow
 https://github.com/twanvl/sts-exporter/releases
 
 A simple mod that exports all cards and enemies, including those added by other mods. The export is in HTML format and includes rendered card images.
-
-=== Infinite Spire ===
-https://github.com/GraysonnG/InfiniteSpire/releases
-
-A mod for Slay the Spire that adds the ability to climb forever and adds a perk tree.
 
 === SuperFastMode ===
 https://github.com/Skrelpoid/SuperFastMode/releases
