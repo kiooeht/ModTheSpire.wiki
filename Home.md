@@ -30,6 +30,13 @@ SlayTheSpire/
     1. Rename `ModTheSpire.jar` to `desktop-1.0.jar`.
     1. Run SlayTheSpire.exe or run Slay the Spire through Steam.
 
+### Mac
+On Mac, depending on your installation, `desktop-1.0.jar` might be located in either:
+* `~/Applications/Slay the Spire.app/Contents/Resources`
+* `~/Library/Application\ Support/Steam/steamapps/common/SlayTheSpire/SlayTheSpire.app/Contents/Resources`
+
+Install ModTheSpire in whichever you find `desktop-1.0.jar`.
+
 ## Writing Mods
 
 There are two ways to mod Slay the Spire using ModTheSpire: Replacing game files and patching. Patching is the preferred method.
