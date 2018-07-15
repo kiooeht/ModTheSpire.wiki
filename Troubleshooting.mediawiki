@@ -65,6 +65,20 @@ SlayTheSpire/
 
 Start Slay the Spire with <code>MTS.cmd</code> if you are playing on PC and <code>MTS.sh</code> if you are playing on Linux.
 
+== NoSuchMethodError ==
+
+If you see the following error, you are most likely running ModTheSpire with Java 9 or 10. ModTheSpire does not work on Java 9 or 10 and requires Java 8. If you start ModTheSpire using the script (see above: ''Are you starting the game with the script?'') you will automatically be using the install of Java 8 that Slay the Spire ships with.
+```
+Exception in thread "Thread-2" java.lang.NoSuchMethodError: sun.reflect.ReflectionFactory.newConstructorAccessor(Ljava/lang/reflect/Constructor;)Lsun/reflect/ConstructorAccessor;
+at com.evacipated.cardcrawl.modthespire.EnumBusterReflect.findConstructorAccessor(EnumBusterReflect.java:211)
+at com.evacipated.cardcrawl.modthespire.EnumBusterReflect.make(EnumBusterReflect.java:70)
+at com.evacipated.cardcrawl.modthespire.EnumBusterReflect.make(EnumBusterReflect.java:49)
+at com.evacipated.cardcrawl.modthespire.Patcher.patchEnums(Patcher.java:125)
+at com.evacipated.cardcrawl.modthespire.Loader.runMods(Loader.java:237)
+at com.evacipated.cardcrawl.modthespire.ui.ModSelectWindow.lambda$null$1(ModSelectWindow.java:199)
+at java.base/java.lang.Thread.run(Unknown Source)
+```
+
 = Developing Mods =
 
 This is a troubleshooting guide to help solve some of the most common issues when developing your first mod. If you are not developing a mod and are simply trying to play Slay the Spire with mods, read the ''Playing With Mods'' section above.
