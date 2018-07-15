@@ -43,6 +43,23 @@ SlayTheSpire/
     MTS.sh (if on Linux)
     ...
 ```
+or this, if you're on Mac:
+
+```
+SlayTheSpire/
+    SlayTheSpire.app/
+        Contents/
+            Info.plist
+            MacOS/
+                run.sh
+            Resources/
+                mods/
+                    mod1.jar
+                    mod2.jar
+                desktop-1.0.jar
+                ModTheSpire.jar
+                MTS.sh
+```
 
 == Are you starting the game with the script? ==
 
