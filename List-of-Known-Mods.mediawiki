@@ -50,7 +50,7 @@ The Mad Science mod adds 75 new cards, and a new character called the Mad Scient
 The Mad Scientist uses small trinkets and powerful attacks that need Fuel. There are cards that offer choices when played, and that have effects when drawn.
 
 === The Servant ===
-https://github.com/lionpkqq/StS-BlackRuseMod
+https://github.com/lionpkqq/StS-BlackRuseMod/releases
 
 The Servant is inspired by Sakuya Izayoi (十六夜 咲夜), a female character appears in Touhou games. She is able to control the flow of time and uses throwing-knives as her primary weapons.
 
