@@ -113,6 +113,11 @@ https://github.com/alexdriedger/CageTheSpire
 
 Adds more Nicolas Cage to the game
 
+=== FetchMod ===
+https://github.com/MurderousDuck/FetchMod/releases
+
+Adds the Fetch keyword. Fetch represents choosing a card from one of your piles and placing it into your hand.
+
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
