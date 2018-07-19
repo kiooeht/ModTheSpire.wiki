@@ -23,7 +23,8 @@ Example file:
   "description": "An example mod to be an example.",
   "version": "0.1",
   "sts_version": "03-29-2018",
-  "mts_version": "2.6.0"
+  "mts_version": "2.6.0",
+  "dependencies": ["basemod"]
 }
 ```
 
