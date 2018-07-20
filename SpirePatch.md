@@ -212,7 +212,9 @@ public class GetCardList
 }
 ```
 
-**Note** Because of the order patches are applied, Replace patching a method will override any Insert or Instrument patches on the same method.
+**Note** Because of the order patches are applied, Replace patching a method will override any Insert or Instrument patches on the same method. 
+
+**Warning: DO NOT use a Replace patch unless absolutely necessary. The destructive nature of Replace patches mean you override any other patches applied to the method you're patching.**
 
 ## Raw
 
