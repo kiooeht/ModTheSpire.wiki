@@ -4,6 +4,7 @@
 * [ModInfo](ModInfo)
 * [SpirePatch](SpirePatch)
   * [@ByRef](@ByRef)
+  * [SpireReturn](SpireReturn)
   * [Matcher](Matcher)
   * [SpireField](SpireField)
   * [PatchingException](PatchingException)
