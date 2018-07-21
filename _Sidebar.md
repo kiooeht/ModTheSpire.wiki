@@ -3,7 +3,7 @@
 * [Troubleshooting Guide](https://github.com/kiooeht/ModTheSpire/wiki/Troubleshooting)
 * [ModInfo](https://github.com/kiooeht/ModTheSpire/wiki/ModInfo)
 * [SpirePatch](https://github.com/kiooeht/ModTheSpire/wiki/SpirePatch)
-  * [@ByRef](../@ByRef)
+  * [@ByRef](@ByRef)
   * [Matcher](https://github.com/kiooeht/ModTheSpire/wiki/Matcher)
   * [SpireField](https://github.com/kiooeht/ModTheSpire/wiki/SpireField)
   * [PatchingException](https://github.com/kiooeht/ModTheSpire/wiki/PatchingException)
