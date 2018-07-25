@@ -55,8 +55,10 @@ https://github.com/lionpkqq/StS-BlackRuseMod/releases
 The Servant is inspired by Sakuya Izayoi (十六夜 咲夜), a female character appears in Touhou games. She is able to control the flow of time and uses throwing-knives as her primary weapons.
 
 == Cards/Relics ==
+=== Hex Cores ===
 https://github.com/cariehl/HexCores/releases
 
+=== XSpire ===
 https://github.com/XBagon/XSpire/releases
 ''Note: Very out of date, doesn't work.''
 
@@ -71,17 +73,18 @@ A mod for Slay the Spire that adds the ability to climb forever and adds a perk 
 === Spike's Relics ===
 https://github.com/spikeof2010/SpikesRelics
 
-A small pack of 12~ relics.
+A small pack of 12~ relics, a few colorless cards, and a few curses.
 
+=== Synergy Relic ===
 https://github.com/twanvl/sts-synergy-relic/releases
 
+=== Custom Cards ===
 https://github.com/twanvl/sts-custom-cards/releases
 
 === Lotus Cards ===
+https://github.com/Gremious/StS-LotusCardsMod/releases
 
 A new archetype for The Silent based on marking enemies.
-
-https://github.com/Gremious/StS-LotusCardsMod/releases
 
 
 == Other ==
