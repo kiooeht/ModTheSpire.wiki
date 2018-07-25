@@ -77,6 +77,11 @@ https://github.com/twanvl/sts-synergy-relic/releases
 
 https://github.com/twanvl/sts-custom-cards/releases
 
+=== A new archetype for The Silent based on marking enemies. ===
+
+https://github.com/Gremious/StS-LotusCardsMod/releases
+
+
 == Other ==
 === Beta Mode ===
 https://github.com/timeracers/BetaMode/releases
