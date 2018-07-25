@@ -68,6 +68,11 @@ https://github.com/GraysonnG/InfiniteSpire/releases
 
 A mod for Slay the Spire that adds the ability to climb forever and adds a perk tree.
 
+=== Spike's Relics ===
+https://github.com/spikeof2010/SpikesRelics
+
+A small pack of 12~ relics.
+
 https://github.com/twanvl/sts-synergy-relic/releases
 
 https://github.com/twanvl/sts-custom-cards/releases
