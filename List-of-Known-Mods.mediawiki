@@ -123,6 +123,11 @@ https://github.com/MurderousDuck/FetchMod/releases
 
 Adds the Fetch keyword. Fetch represents choosing a card from one of your piles and placing it into your hand.
 
+=== AscensionPlus ===
+https://github.com/will2216/Ascension-plus/releases
+
+Adds additional levels of ascension to Slay The Spire.
+
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
