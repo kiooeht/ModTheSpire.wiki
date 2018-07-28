@@ -54,6 +54,10 @@ public static void Prefix(Ironclad __instance)
 }
 ```
 
+#### Features
+* [@ByRef](https://github.com/kiooeht/ModTheSpire/wiki/@ByRef)
+* [SpireReturn](https://github.com/kiooeht/ModTheSpire/wiki/SpireReturn)
+
 ## Postfix
 
 Postfix patching inserts a call to your `Postfix` method at the end of the method you are patching. Postfix patches can also change the return value of the patched method. You can do this by adding a return value to your `Postfix` method. If you also add another parameter as the first parameter to your `Postfix` method of the same type as your `Postfix` returns, you will be passed the original return value of the patched method.
@@ -131,6 +135,10 @@ public static void Insert(Ironclad __instance, String param1, String param2, int
 	...
 }
 ```
+
+#### Features
+* [@ByRef](https://github.com/kiooeht/ModTheSpire/wiki/@ByRef)
+* [SpireReturn](https://github.com/kiooeht/ModTheSpire/wiki/SpireReturn)
 
 ### Locator
 
