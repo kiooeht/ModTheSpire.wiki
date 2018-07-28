@@ -81,6 +81,9 @@ https://github.com/twanvl/sts-synergy-relic/releases
 === Custom Cards ===
 https://github.com/twanvl/sts-custom-cards/releases
 
+=== Lotus Cards ===
+A mod for Slay the Spire which adds a new "Lotus Mark" archetype for The Silent.
+https://github.com/Gremious/StS-LotusCardsMod/releases
 
 
 == Other ==
