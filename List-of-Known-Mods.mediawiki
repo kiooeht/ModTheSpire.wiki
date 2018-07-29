@@ -54,6 +54,11 @@ https://github.com/lionpkqq/StS-BlackRuseMod/releases
 
 The Servant is inspired by Sakuya Izayoi (十六夜 咲夜), a female character appears in Touhou games. She is able to control the flow of time and uses throwing-knives as her primary weapons.
 
+=== The Marksman ===
+https://github.com/Villfuk02/The-Marksman/releases
+
+This mod add new character called The Marksman and everything what the character needsy which contains new mechanics like Critical hits and Burning. Also changes Burns to light you on fire and adds a new shared relic: Scales Of Injustice.
+
 == Cards/Relics ==
 === Hex Cores ===
 https://github.com/cariehl/HexCores/releases
