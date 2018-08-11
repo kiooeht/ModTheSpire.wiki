@@ -3,6 +3,7 @@ The `@SpireInitializer` annotation allows a mod to mark a class (or classes) to 
 The `initialize` method must be **public static** and take no arguments.
 
 ```Java
+@SpireInitializer
 public class ExampleMod
 {
     public static void initialize()
