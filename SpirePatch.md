@@ -153,7 +153,7 @@ ModTheSpire provides an API that can assist you in finding the lines that match 
 public class PostRenderHook {
 
   @SpireInsertPatch(localvars={"sb"})
-  public static void Insert(Object __obj_instance, SpriteBatch sb) {
+  public static void Insert(CardCrawlGame __instance, SpriteBatch sb) {
     // draw things right before the SpriteBatch has `end` called
   }
 
