@@ -60,6 +60,12 @@ https://github.com/Villfuk02/The-Marksman/releases
 This mod add new character called The Marksman with new mechanics like Critical hits and Burning. Also changes Burns to light you on fire and adds a new shared relic: Scales Of Injustice.
 You can discuss and report bugs on the official discord server: https://discord.gg/XRveS4P
 
+== Yuyuko ==
+https://github.com/gogo81745/YuyukoMod/releases
+
+== Marisa ==
+https://github.com/lf201014/STS_ThMod_MRS/releases
+
 == Cards/Relics ==
 === Hex Cores ===
 https://github.com/cariehl/HexCores/releases
