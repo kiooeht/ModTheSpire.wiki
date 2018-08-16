@@ -153,6 +153,10 @@ Adds the Fetch keyword. Fetch represents choosing a card from one of your piles 
 https://github.com/will2216/Ascension-plus/releases
 
 Adds additional levels of ascension to Slay The Spire.
+=== Relic Sorter ===
+https://github.com/GraysonnG/RelicSorter
+
+Allows you to right click a relic to move it to the front of the list.
 
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
