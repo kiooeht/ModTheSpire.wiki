@@ -31,7 +31,11 @@ public static void [PatchMethod]([InstanceType] __instance, [parameters]...) { .
 @SpirePatch(
 	cls="com.megacrit.cardcrawl.characters.AbstractPlayer",
 	method="useCard",
-	paramtypes={"com.megacrit.cardcrawl.cards.AbstractCard", "com.megacrit.cardcrawl.monsters.AbstractMonster", "int"}
+	paramtypes={
+		"com.megacrit.cardcrawl.cards.AbstractCard",
+		"com.megacrit.cardcrawl.monsters.AbstractMonster",
+		"int"
+	}
 )
 public static class ExamplePatch
 {
