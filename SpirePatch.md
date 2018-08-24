@@ -170,7 +170,10 @@ The reason why `Locator` is preferable to `rloc` is because it can patch based o
 ModTheSpire provides an API that can assist you in finding the lines that match your expected location. The `LineFinder` provides two methods `findInOrder` and `findAllInOrder` that can be used to find the _first_ or find _all_ the lines matching a description specified by a `List<Matcher> expectedMatches` and `Matcher finalMatch`. This uses the `Matcher` type which is a simple way to express that you want to for example match a `new` declaration or a method call. Example for finding the line at which the `end` method is called on the `SpireBatch` in the `render` method on `CardCrawlGame`.
 
 ```Java
-@SpirePatch(cls="com.megacrit.cardcrawl.core.CardCrawlGame", method="render")
+@SpirePatch(
+  clz=CardCrawlGame.class,
+  method="render"
+)
 public class PostRenderHook {
 
   @SpireInsertPatch(
@@ -232,7 +235,7 @@ For example, the following patch will replace the method body of `CardLibary.get
 
 ```Java
 @SpirePatch(
-    cls="com.megacrit.cardcrawl.helpers.CardLibrary",
+    clz=CardLibrary.class,
     method="getCardList"
 )
 public class GetCardList
