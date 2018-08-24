@@ -7,6 +7,8 @@ Slay the Spire mod which provides a modding API and a dev console.
 === Friendly Minions ===
 https://github.com/Kobting/STSFriendlyMinions/releases
 
+Library for creating friendly minions for custom and base-game characters.
+
 == New Characters ==
 === The Seeker ===
 https://github.com/gskleres/FruityMod-StS/releases
