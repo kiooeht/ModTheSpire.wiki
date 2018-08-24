@@ -97,7 +97,7 @@ You may also use the `@SpireInsertPatch` annotation to denote a method to be an 
 
 ### @SpireInsertPatch Parameters
 
-Either `loc` or `rloc` _must_ be given. The patch method will be called directly before the line number specified. You can find the line numbers by using a java decompiler. [JD-GUI](https://github.com/java-decompiler/jd-gui/releases) seems to work best for getting correct line numbers. If JD-GUI can't decompile a class, use [Luyten](https://github.com/deathmarine/Luyten/releases) and turn on debug line numbers (Settings > Show Debug Line Numbers). The line numbers you want appear as comments at the start of each line in Luyten (ex: `/*SL:27*/`).
+Either `loc` or `rloc` or `locator` _must_ be given. The patch method will be called directly before the line number specified. You can find the line numbers by using a java decompiler. [JD-GUI](https://github.com/java-decompiler/jd-gui/releases) seems to work best for getting correct line numbers. If JD-GUI can't decompile a class, use [Luyten](https://github.com/deathmarine/Luyten/releases) and turn on debug line numbers (Settings > Show Debug Line Numbers). The line numbers you want appear as comments at the start of each line in Luyten (ex: `/*SL:27*/`).
 
 Example, with `loc=121`:
 
@@ -161,7 +161,7 @@ public static void Insert(Ironclad __instance, String param1, String param2, int
 
 ### Locator
 
-Since Slay The Spire is on a weekly update schedule, line numbers are subject to a lot of change. As such `rloc` is almost always preferable to `loc` since it is resilient to other areas of the file being patched changing. However, if you want a patch that is even more resilient to the weekly patches than `rloc`, you can use a `Locator`. A `Locator` is a function that is passed the raw `CtBehavior` from the Javassist API for the method your @SpireInsertPatch is patching. The `Locator` returns an array of line numbers that indicate where the patch should be applied. When using a `Locator` you _should not_ specify `loc`, `rloc`, `locs`, or `rlocs` on your @SpireInsertPatch because the `Locator` will handle finding the line number.
+Since Slay The Spire is on a weekly update schedule, line numbers are subject to a lot of change. As such `rloc` is almost always preferable to `loc` since it is resilient to other areas of the file being patched changing. However, if you want a patch that is even more resilient to the weekly patches than `rloc`, you can use a `Locator`. A `Locator` is a function that is passed the raw `CtBehavior` from the Javassist API for the method your @SpireInsertPatch is patching. The `Locator` returns an array of line numbers that indicate where the patch should be applied. To specify a Locator, use the `locator` parameter of `@SpireInsertPatch`. When using a `Locator` you _should not_ specify `loc`, `rloc`, `locs`, or `rlocs` on your `@SpireInsertPatch` because the `Locator` will handle finding the line number.
 
 The reason why `Locator` is preferable to `rloc` is because it can patch based on the _game logic_. For example, the fact that the game creates a `new AbstractDungeon` to start the game isn't likely to change ever, _however_, the location of the line where the game creates the `new AbstractDungeon` could change if the developers make some unrelated changes to the calling method. This change by the devs shouldn't prevent the patch from working but if the patch was done with `rloc` is very likely to fail now. Instead, with a `Locator` you can explicitly specify that you want to patch the line before the creation of `new AbstractDungeon` so no matter where that line changes to, the patch will always find it.
 
@@ -171,7 +171,10 @@ ModTheSpire provides an API that can assist you in finding the lines that match 
 @SpirePatch(cls="com.megacrit.cardcrawl.core.CardCrawlGame", method="render")
 public class PostRenderHook {
 
-  @SpireInsertPatch(localvars={"sb"})
+  @SpireInsertPatch(
+    locator=Locator.class,
+    localvars={"sb"}
+  )
   public static void Insert(CardCrawlGame __instance, SpriteBatch sb) {
     // draw things right before the SpriteBatch has `end` called
   }
