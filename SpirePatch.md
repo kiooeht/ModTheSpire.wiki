@@ -21,20 +21,22 @@ public static void [PatchMethod]([InstanceType] __instance, [parameters]...) { .
 
 ### @SpirePatch Parameters
 
-* __cls__ Defines the class that contains the method to be patched. Must be the complete class path and class name.
+* __clz__ Defines the class that contains the method to be patched.
+* __cls__ **(Old way)** Defines the class that contains the method to be patched. Must be the complete class path and class name.
 * __method__ Defines the method to be patched.
   * Use `SpirePatch.CONSTRUCTOR` to target a constructor.
   * Use `SpirePatch.STATICINITIALIZER` to target a static initializer.
-* __paramtypes__ Defines the parameter types of the method to be patched (only necessary if multiple methods with the same name exist). Type names must be complete class path and class name.
+* __paramtypez__ Defines the parameter types of the method to be patched (only necessary if multiple methods with the same name exist).
+* __paramtypes__ **(Old way)** Defines the parameter types of the method to be patched (only necessary if multiple methods with the same name exist). Type names must be complete class path and class name.
 
 ```Java
 @SpirePatch(
-	cls="com.megacrit.cardcrawl.characters.AbstractPlayer",
+	clz=AbstractPlayer.class,
 	method="useCard",
-	paramtypes={
-		"com.megacrit.cardcrawl.cards.AbstractCard",
-		"com.megacrit.cardcrawl.monsters.AbstractMonster",
-		"int"
+	paramtypez={
+		AbstractCard.class,
+		AbstractMonster.class,
+		int.class
 	}
 )
 public static class ExamplePatch
