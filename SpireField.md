@@ -9,7 +9,7 @@ To do so, start by making a [SpirePatch](https://github.com/kiooeht/ModTheSpire/
 )
 public class ExampleField
 {
-    public static SpireField<String> example = new SpireField<>("default value");
+    public static SpireField<String> example = new SpireField<>(() -> "default value");
 }
 ```
 
