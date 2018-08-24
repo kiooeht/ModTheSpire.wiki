@@ -51,8 +51,16 @@ Patches are applied first in order of type, then in order of mod. Patch type is 
 
 Prefix patching inserts a call to your `Prefix` method at the start of the method you are patching.
 
+You may also use the `@SpirePrefixPatch` annotation to denote a method to be a Prefix.
+
 ```Java
 public static void Prefix(Ironclad __instance)
+{
+	...
+}
+
+@SpirePrefixPatch
+public static void Foobar(Ironclad __instance)
 {
 	...
 }
@@ -66,6 +74,8 @@ public static void Prefix(Ironclad __instance)
 
 Postfix patching inserts a call to your `Postfix` method at the end of the method you are patching. Postfix patches can also change the return value of the patched method. You can do this by adding a return value to your `Postfix` method. If you also add another parameter as the first parameter to your `Postfix` method of the same type as your `Postfix` returns, you will be passed the original return value of the patched method.
 
+You may also use the `@SpirePostfixPatch` annotation to denote a method to be a Postfix.
+
 ```Java
 public static void Postfix(Ironclad __instance)
 // or
@@ -74,11 +84,16 @@ public static ArrayList<String> Postfix(ArrayList<String> __result, Ironclad __i
 	__result.add("Example Card");
 	return __result;
 }
+
+@SpirePostfixPatch
+public static void Foobar(Ironclad __instance)
 ```
 
 ## Insert
 
 Insert patching inserts a call to your `Insert` method in middle of the method you are patching. An `Insert` method must be accompanied by the @SpireInsertPatch.
+
+You may also use the `@SpireInsertPatch` annotation to denote a method to be an Insert.
 
 ### @SpireInsertPatch Parameters
 
