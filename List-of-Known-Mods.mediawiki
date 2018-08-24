@@ -4,6 +4,9 @@ https://github.com/daviscook477/BaseMod/releases
 
 Slay the Spire mod which provides a modding API and a dev console.
 
+=== Friendly Minions ===
+https://github.com/Kobting/STSFriendlyMinions/releases
+
 == New Characters ==
 === The Seeker ===
 https://github.com/gskleres/FruityMod-StS/releases
@@ -17,9 +20,6 @@ A character based on the Final Fantasy XIV Black Mage, for now there are not man
 
 === Necromancer ===
 https://github.com/ShikiSeiren/NecroMod/releases
-
-=== Hybrid Character ===
-https://github.com/twanvl/sts-hybrid-character/releases
 
 === Juggernaut ===
 A heavily armored brute, as adept at dealing fearsome blows as he is at taking them. <br/>
@@ -108,7 +108,6 @@ https://github.com/twanvl/sts-custom-cards/releases
 A mod for Slay the Spire which adds a new "Lotus Mark" archetype for The Silent.
 https://github.com/Gremious/StS-LotusCardsMod/releases
 
-
 == Other ==
 === Beta Mode ===
 https://github.com/timeracers/BetaMode/releases
@@ -119,11 +118,6 @@ This mod makes the game run in the beta configuration so you don't have to unins
 https://github.com/timeracers/ColoredMap/releases
 
 This mod allows you to configure the color of the map icons and their outline colors.
-
-=== Custom Climb ===
-https://github.com/daviscook477/CustomClimb/releases
-
-Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
 
 === Always Whale ===
 https://github.com/Modernkennnern/STS_AlwaysWhale/releases
@@ -163,6 +157,15 @@ Adds additional levels of ascension to Slay The Spire.
 https://github.com/GraysonnG/RelicSorter
 
 Allows you to right click a relic to move it to the front of the list.
+
+== Deprecated Mods ==
+=== Hybrid Character ===
+https://github.com/twanvl/sts-hybrid-character/releases
+
+=== Custom Climb ===
+https://github.com/daviscook477/CustomClimb/releases
+
+Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
 
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
