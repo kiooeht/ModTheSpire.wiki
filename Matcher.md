@@ -14,6 +14,9 @@ Constructor:
 Matches: constructor call, i.e. `super()` or `this()`
 
 Constructor:
+* `Class<?> clazz` the Class type of the the class that the constructor is calling
+* `String methodName` (optional) the name of the method being called, either `super` or `this`
+Or:
 * `String className` the name of the class that the constructor is calling
 * `String methodName` (optional) the name of the method being called, either `super` or `this`
 
@@ -22,6 +25,9 @@ Constructor:
 Matches: field access expressions, i.e. `myObject.myField`
 
 Constructor:
+* `Class<?> clazz` the Class type of the the class that is having its field accessed
+* `String fieldName` the name of the field being accessed
+Or:
 * `String className` the name of the class that is having its field accessed
 * `String fieldName` the name of the field being accessed
 
@@ -30,6 +36,9 @@ Constructor:
 Matches: catch clauses, i.e. `catch (SomethingException e) {// do stuff}`
 
 Constructor:
+* `Class<?> exceptionType` the Class type of the class of exception that is being caught
+* `boolean isFinally` if this matches a `catch` or `finally` clause
+Or:
 * `String exceptionType` the name of the class of exception that is being caught
 * `boolean isFinally` if this matches a `catch` or `finally` clause
 
@@ -38,6 +47,8 @@ Constructor:
 Matches: instanceof expressions, i.e. `myObject instanceof Animal`
 
 Constructor:
+* `Class<?> clazz` the Class type the type that we're checking if the object is an instance of
+Or:
 * `String comparedToType` the name of the type that we're checking if the object is an instance of
 
 ## Matcher.MethodCallMatcher
@@ -45,6 +56,9 @@ Constructor:
 Matches: method calls, i.e. `myObject.doAThing()`
 
 Constructor:
+* `Class<?> clazz` the Class type of the class of the object this method is being called on
+* `String methodName` the name of the method that is being called
+Or:
 * `String className` the name of the class of the object this method is being called on
 * `String methodName` the name of the method that is being called
 
@@ -53,6 +67,8 @@ Constructor:
 Matches: new array expressions, i.e. `myArray = new int[3]`
 
 Constructor:
+* `Class<?> clazz` the Class type of the class that is the type of the array
+Or:
 * `String className` the name of the class that is the type of the array
 
 ## Matcher.NewExprMatcher
@@ -60,4 +76,6 @@ Constructor:
 Matches: new expressions, i.e. `new Object()`
 
 Constructor:
+* `Class<?> clazz` the Class type of the class that is being constructed
+Or:
 * `String className` the name of the class that is being constructed
