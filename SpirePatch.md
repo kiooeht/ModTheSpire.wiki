@@ -187,7 +187,7 @@ public class PostRenderHook {
   // ModTheSpire searches for a nested class that extends SpireInsertLocator
   // This class will be the Locator for the @SpireInsertPatch
   // When a Locator is not specified, ModTheSpire uses the default behavior for the @SpireInsertPatch
-  public static class Locator extends SpireInsertLocator {
+  private static class Locator extends SpireInsertLocator {
     // This is the abstract method from SpireInsertLocator that will be used to find the line
     // numbers you want this patch inserted at
     public int[] Locate(CtBehavior ctMethodToPatch) throws CannotCompileException, PatchingException {
