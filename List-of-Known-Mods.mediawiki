@@ -74,7 +74,8 @@ https://github.com/JohnnyDevo/The-Mystic-Project/releases
 Adds a new character: The Mystic, A master of two opposed styles. Along with a full complement of 75 colored cards and 6 related special rarity colorless cards. The cards are split by keywords and often have bonuses for playing a card of the other type, rewarding diverse deck-building.
 
 === Yohane ===
-https://github.com/ReinaSHSL/Yohane-/releases/
+https://reinashsl.github.io/
+
 Note: Requires Friendly Minions to run (https://github.com/Kobting/STSFriendlyMinions/releases)
 
 Adds a new character: Yohane from Love Live! Yohane is a character all about trade offs and big numbers. Many cards are powerful, but have some sort of negative effect to them requiring well thought out plays, highly rewarding plays.
