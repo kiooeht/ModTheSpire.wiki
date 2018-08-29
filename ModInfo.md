@@ -24,7 +24,8 @@ Example file:
   "version": "0.1",
   "sts_version": "03-29-2018",
   "mts_version": "2.6.0",
-  "dependencies": ["basemod"]
+  "dependencies": ["basemod"],
+  "update_json": "https://api.github.com/repos/kiooeht/ExampleMod/releases/latest"
 }
 ```
 
