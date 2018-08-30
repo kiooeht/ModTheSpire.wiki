@@ -177,10 +177,11 @@ https://github.com/will2216/Ascension-plus/releases
 
 Adds additional levels of ascension to Slay The Spire.
 
+=== XSpire ===
+https://github.com/XBagon/XSpire/releases
+
+
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
 
 https://github.com/karakasis/STS_AutoRoute/releases
-
-=== XSpire ===
-https://github.com/XBagon/XSpire/releases
