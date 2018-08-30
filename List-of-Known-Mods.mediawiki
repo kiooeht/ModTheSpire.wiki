@@ -93,10 +93,6 @@ Contains a complete character with fully custom artwork, and a complete pool of 
 === Hex Cores ===
 https://github.com/cariehl/HexCores/releases
 
-=== XSpire ===
-https://github.com/XBagon/XSpire/releases
-''Note: Very out of date, doesn't work.''
-
 === Replay The Spire ===
 https://github.com/AstroPenguin642/Replay-the-Spire/releases
 
@@ -185,3 +181,6 @@ Adds additional levels of ascension to Slay The Spire.
 https://github.com/Rodrive/sts-deckbuilder
 
 https://github.com/karakasis/STS_AutoRoute/releases
+
+=== XSpire ===
+https://github.com/XBagon/XSpire/releases
