@@ -161,10 +161,7 @@ https://github.com/MurderousDuck/FetchMod/releases
 
 Adds the Fetch keyword. Fetch represents choosing a card from one of your piles and placing it into your hand.
 
-=== AscensionPlus ===
-https://github.com/will2216/Ascension-plus/releases
 
-Adds additional levels of ascension to Slay The Spire.
 === Relic Sorter ===
 https://github.com/GraysonnG/RelicSorter
 
@@ -178,6 +175,11 @@ https://github.com/twanvl/sts-hybrid-character/releases
 https://github.com/daviscook477/CustomClimb/releases
 
 Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
+
+=== AscensionPlus ===
+https://github.com/will2216/Ascension-plus/releases
+
+Adds additional levels of ascension to Slay The Spire.
 
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
