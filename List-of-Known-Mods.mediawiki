@@ -116,6 +116,11 @@ https://github.com/twanvl/sts-custom-cards/releases
 A mod for Slay the Spire which adds a new "Lotus Mark" archetype for The Silent.
 https://github.com/Gremious/StS-LotusCardsMod/releases
 
+=== RNG ===
+https://github.com/ReinaSHSL/StS-RNG/releases/tag/v1
+
+Adds the Random Nob Generator as a Boss Relic. Gain 2 Energy at the start of every combat but 30% of the time a Gremlin Nob will appear.
+
 == Other ==
 === Beta Mode ===
 https://github.com/timeracers/BetaMode/releases
