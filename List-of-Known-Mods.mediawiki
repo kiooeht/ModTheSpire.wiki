@@ -160,6 +160,11 @@ https://github.com/MurderousDuck/FetchMod/releases
 
 Adds the Fetch keyword. Fetch represents choosing a card from one of your piles and placing it into your hand.
 
+=== Shop Mod ===
+https://github.com/twanvl/sts-shop-mod/releases
+
+Modifies the merchant's shop, allowing you to buy more items.
+
 
 === Relic Sorter ===
 https://github.com/GraysonnG/RelicSorter
