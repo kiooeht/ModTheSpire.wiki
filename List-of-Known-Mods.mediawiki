@@ -171,6 +171,11 @@ https://github.com/GraysonnG/RelicSorter
 
 Allows you to right click a relic to move it to the front of the list.
 
+=== AscensionPlus ===
+https://github.com/will2216/Ascension-plus/releases
+
+Adds additional levels of ascension to Slay The Spire.
+
 == Deprecated Mods ==
 === Hybrid Character ===
 https://github.com/twanvl/sts-hybrid-character/releases
@@ -180,10 +185,6 @@ https://github.com/daviscook477/CustomClimb/releases
 
 Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
 
-=== AscensionPlus ===
-https://github.com/will2216/Ascension-plus/releases
-
-Adds additional levels of ascension to Slay The Spire.
 
 === XSpire ===
 https://github.com/XBagon/XSpire/releases
