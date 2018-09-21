@@ -9,6 +9,11 @@ https://github.com/Kobting/STSFriendlyMinions/releases
 
 Library for creating friendly minions for custom and base-game characters.
 
+=== StSLib ===
+https://github.com/kiooeht/StSLib/releases
+
+A small collection of common keywords and mechanics so each mod doesn't have to re-implement them.
+
 == New Characters ==
 === The Seeker ===
 https://github.com/gskleres/FruityMod-StS/releases
@@ -98,6 +103,11 @@ https://github.com/AstroPenguin642/Replay-the-Spire/releases
 https://github.com/GraysonnG/InfiniteSpire/releases
 
 A mod for Slay the Spire that adds the ability to climb forever and adds a perk tree.
+
+=== Hubris ===
+https://github.com/kiooeht/Hubris/releases
+
+A content expansion mod that adds new cards, curses, relics, events, and bosses.
 
 === Spike's Relics ===
 https://github.com/spikeof2010/SpikesRelics/releases
