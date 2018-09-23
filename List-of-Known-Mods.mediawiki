@@ -194,6 +194,11 @@ https://github.com/will2216/Ascension-plus/releases
 
 Adds additional levels of ascension to Slay The Spire.
 
+=== More Monsters ===
+https://github.com/twanvl/sts-more-monsters/releases
+
+Adds several new monsters, elites and bosses.
+
 == Deprecated Mods ==
 === Hybrid Character ===
 https://github.com/twanvl/sts-hybrid-character/releases
