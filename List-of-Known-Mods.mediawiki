@@ -117,6 +117,11 @@ https://github.com/kiooeht/Hubris/releases
 
 A content expansion mod that adds new cards, curses, relics, events, and bosses.
 
+=== Blakkmod ===
+https://github.com/blakkthunderr/Blakkmod/releases
+
+A mod that contains relics, bosses, cards, and more. Focused on not being too game-breaking or unbalanced.
+
 === Spike's Relics ===
 https://github.com/spikeof2010/SpikesRelics/releases
 
