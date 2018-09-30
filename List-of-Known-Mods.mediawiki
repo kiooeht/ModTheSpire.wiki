@@ -20,20 +20,6 @@ https://github.com/gskleres/FruityMod-StS/releases
 
 Fruity Mod for Slay the Spire adds an entirely new character class, The Seeker, and a new set of 75 cards for him to use. The Seeker is a purple colored combination mage/astronomer that uses power from the Astral Plane to cast his spells upon himself and his enemies.
 
-=== Black Mage ===
-https://github.com/GraysonnG/BlackMageMod/releases
-
-A character based on the Final Fantasy XIV Black Mage, for now there are not many cards, but it is planned for there to be plenty of cards to choose from, custom ? events and some unique mechanics.
-
-=== Necromancer ===
-https://github.com/ShikiSeiren/NecroMod/releases
-
-=== Juggernaut ===
-A heavily armored brute, as adept at dealing fearsome blows as he is at taking them. <br/>
-His reckless temperament causes him to act without fear of consequences. <br/>
-Themes: Plated Armor, Strength, Draw-Reduction, Negative Dexterity, Confusion, Overflow (Unique end-of-turn effects while the card is in hand). <br/>
-https://github.com/Paltorz/JuggerMod/releases
-
 === The Valiant ===
 https://github.com/ArchSinccubus/ModTheSpireCharacterProject/releases
 
@@ -204,7 +190,24 @@ https://github.com/twanvl/sts-more-monsters/releases
 
 Adds several new monsters, elites and bosses.
 
-== Deprecated Mods ==
+== Outdated Mods ==
+Mods that are no longer maintained and no longer work.
+
+=== Black Mage ===
+https://github.com/GraysonnG/BlackMageMod/releases
+
+A character based on the Final Fantasy XIV Black Mage, for now there are not many cards, but it is planned for there to be plenty of cards to choose from, custom ? events and some unique mechanics.
+
+=== Necromancer ===
+https://github.com/ShikiSeiren/NecroMod/releases
+
+=== Juggernaut ===
+https://github.com/Paltorz/JuggerMod/releases
+
+A heavily armored brute, as adept at dealing fearsome blows as he is at taking them. <br/>
+His reckless temperament causes him to act without fear of consequences. <br/>
+Themes: Plated Armor, Strength, Draw-Reduction, Negative Dexterity, Confusion, Overflow (Unique end-of-turn effects while the card is in hand).
+
 === Hybrid Character ===
 https://github.com/twanvl/sts-hybrid-character/releases
 
@@ -212,7 +215,6 @@ https://github.com/twanvl/sts-hybrid-character/releases
 https://github.com/daviscook477/CustomClimb/releases
 
 Custom Climb for Slay the Spire adds a new gameplay mode that lets you pick and choose your daily run modifiers.
-
 
 === XSpire ===
 https://github.com/XBagon/XSpire/releases
