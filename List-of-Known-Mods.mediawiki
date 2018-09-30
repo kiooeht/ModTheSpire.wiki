@@ -81,9 +81,6 @@ Adds a new character with 75 cards, 4 relics, and a new Act 2 boss - with lots m
 Designed by the wonderful folks in Rhapsody's Discord channel.
 
 == Cards/Relics ==
-=== Hex Cores ===
-https://github.com/cariehl/HexCores/releases
-
 === Replay The Spire ===
 https://github.com/AstroPenguin642/Replay-the-Spire/releases
 
@@ -168,7 +165,6 @@ https://github.com/twanvl/sts-shop-mod/releases
 
 Modifies the merchant's shop, allowing you to buy more items.
 
-
 === Relic Sorter ===
 https://github.com/GraysonnG/RelicSorter
 
@@ -210,6 +206,9 @@ You can discuss and report bugs on the official discord server: https://discord.
 
 === Hybrid Character ===
 https://github.com/twanvl/sts-hybrid-character/releases
+
+=== Hex Cores ===
+https://github.com/cariehl/HexCores/releases
 
 === Custom Climb ===
 https://github.com/daviscook477/CustomClimb/releases
