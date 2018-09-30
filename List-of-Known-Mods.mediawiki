@@ -47,12 +47,6 @@ https://github.com/lionpkqq/StS-BlackRuseMod/releases
 
 The Servant is inspired by Sakuya Izayoi (十六夜 咲夜), a female character appears in Touhou games. She is able to control the flow of time and uses throwing-knives as her primary weapons.
 
-=== The Marksman (outdated) ===
-https://github.com/Villfuk02/The-Marksman/releases
-
-This mod add new character called The Marksman with new mechanics like Critical hits and Burning. Also changes Burns to light you on fire and adds a new shared relic: Scales Of Injustice.
-You can discuss and report bugs on the official discord server: https://discord.gg/XRveS4P
-
 === Yuyuko ===
 https://github.com/gogo81745/YuyukoMod/releases
 
@@ -207,6 +201,12 @@ https://github.com/Paltorz/JuggerMod/releases
 A heavily armored brute, as adept at dealing fearsome blows as he is at taking them. <br/>
 His reckless temperament causes him to act without fear of consequences. <br/>
 Themes: Plated Armor, Strength, Draw-Reduction, Negative Dexterity, Confusion, Overflow (Unique end-of-turn effects while the card is in hand).
+
+=== The Marksman ===
+https://github.com/Villfuk02/The-Marksman/releases
+
+This mod add new character called The Marksman with new mechanics like Critical hits and Burning. Also changes Burns to light you on fire and adds a new shared relic: Scales Of Injustice.
+You can discuss and report bugs on the official discord server: https://discord.gg/XRveS4P
 
 === Hybrid Character ===
 https://github.com/twanvl/sts-hybrid-character/releases
