@@ -30,6 +30,11 @@ Example file:
 }
 ```
 
+### Versioning ###
+Mod version numbers (the "version" property) use Semantic Versioning. Read up on it at https://semver.org/ so your version numbers are correct.
+
+If you don't use proper Semantic Versioning, the auto-updater won't function properly for your mod.
+
 ## Old Format, DO NOT USE ##
 This old mod info format exists for legacy and backward compatibility reasons.
 
