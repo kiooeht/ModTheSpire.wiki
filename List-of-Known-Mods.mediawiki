@@ -170,6 +170,11 @@ https://github.com/GraysonnG/RelicSorter
 
 Allows you to right click a relic to move it to the front of the list.
 
+=== Relic Relevance (Reorder)===
+https://github.com/MartinIvancic/stsrelicrelevance/releases
+
+Orders relics from most relevant (e.g. countdown relics) to irrelevant (e.g. all charges used). It groups relics by when they activate (on card use, on card exhaust, on combat end, etc) and then orders the groups from most activated to those that don't activate anymore (e.g. War Paint activates only once, on pickup).
+
 === AscensionPlus ===
 https://github.com/will2216/Ascension-plus/releases
 
