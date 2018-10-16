@@ -172,6 +172,11 @@ https://github.com/twanvl/sts-shop-mod/releases
 
 Modifies the merchant's shop, allowing you to buy more items.
 
+=== Mimic Mod ===
+https://github.com/GraysonnG/MimicMod
+
+Adds Mimics!
+
 === Relic Sorter ===
 https://github.com/GraysonnG/RelicSorter
 
