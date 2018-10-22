@@ -254,3 +254,7 @@ Adds a relic (Bonsai Tree) to the game that offers synergistic cards at card rew
 https://github.com/Rodrive/sts-deckbuilder
 
 https://github.com/karakasis/STS_AutoRoute/releases
+
+=== StS Card Images Creator ===
+https://github.com/JohnnyBazooka89/StSModdingToolCardImagesCreator
+This is a java tool for the Modders to automatically cut the image into Slay the Spire cards.
