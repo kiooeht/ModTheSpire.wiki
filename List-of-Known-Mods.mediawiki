@@ -204,7 +204,7 @@ Adds additional levels of ascension to Slay The Spire.
 === AscensionMinus ===
 https://github.com/yhrcyt/StS-AscensionMinusMod/releases
 
-Adds negative levels of ascension to Slay The Spire.
+Adds negative levels of ascension to Slay The Spire, as well as a new custom modifier called "Blightless" that makes you immune to blights.
 Not yet compatible with Ascension Plus.
 
 == Outdated Mods ==
