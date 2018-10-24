@@ -230,6 +230,9 @@ https://github.com/yhrcyt/StS-AscensionMinusMod/releases
 Adds negative levels of ascension to Slay The Spire, as well as a new custom modifier called "Blightless" that makes you immune to blights.
 Not yet compatible with Ascension Plus.
 
+=== Conspire ===
+https://github.com/twanvl/sts-conspire/releases
+
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
 
@@ -278,6 +281,7 @@ https://github.com/XBagon/XSpire/releases
 https://github.com/twanvl/sts-synergy-relic/releases
 
 Adds a relic (Bonsai Tree) to the game that offers synergistic cards at card reward screens. By clicking on the small tree in the menu, you can configure whether to start with this relic. (Currently does not include cards for The Defect, or any cards released after March 15th.)
+
 
 == External Tools (not Mods) ==
 https://github.com/Rodrive/sts-deckbuilder
