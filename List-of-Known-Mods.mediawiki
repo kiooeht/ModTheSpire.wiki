@@ -230,6 +230,14 @@ https://github.com/yhrcyt/StS-AscensionMinusMod/releases
 Adds negative levels of ascension to Slay The Spire, as well as a new custom modifier called "Blightless" that makes you immune to blights.
 Not yet compatible with Ascension Plus.
 
+<a id="The_Default_Base"/>
+=== Default Mod Base ===
+https://github.com/Gremious/StS-DefaultModBase/releases
+
+A default "clean and over-commented" slate for starting a mod. All you have to do is rename! Mostly recommended for beginners to modding to go through alongside the wiki if code from other mods is too complicated to understand. 
+Add 1 character (the Default) with a minimal functioning set of cards (1 of each type and rarity), a relic, custom animations, etc.
+
+
 === Conspire ===
 https://github.com/twanvl/sts-conspire/releases
 
