@@ -8,7 +8,7 @@ class A
 
     protected void bar() {}
 
-    private void baz(int i) {}
+    private int baz(int i) { return i; }
 }
 
 class B extends A
@@ -23,7 +23,7 @@ class B extends A
 
     // Error
     @Override
-    private void baz(int i) {}
+    private int baz(int i) { return i + 1; }
 }
 ```
 
@@ -31,25 +31,25 @@ But `SpireOverride` allows you to:
 ```Java
 class A
 {
-    private void baz(int i) {}
+    private int baz(int i) { return i; }
 }
 
 class B extends A
 {
     // Good
     @SpireOverride
-    protected void baz(int i) {}
+    protected int baz(int i) { return i + 1; }
 }
 ```
 
 If you want to call the super version of the `SpireOverride` method, use `SpireSuper.call`:
 ```Java
 @SpireOverride
-protected void baz(int i)
+protected int baz(int i)
 {
     // Error
-    super.baz(i + 1);
+    return super.baz(i + 1);
     // Use SpireSuper instead
-    SpireSuper.call(i + 1);
+    return SpireSuper.call(i + 1);
 }
 ```
