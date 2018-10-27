@@ -7,6 +7,7 @@
   * [SpireReturn](SpireReturn)
   * [Matcher](Matcher)
   * [SpireField](SpireField)
+  * [SpireOverride](SpireOverride)
   * [PatchingException](PatchingException)
 * [SpireInitializer](SpireInitializer)
 * [SpireEnum](SpireEnum)
