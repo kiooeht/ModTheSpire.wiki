@@ -106,6 +106,14 @@ Adds a new character for Slay The Spire, named The Blackbeard, with 75 new cards
 
 The Blackbeard is a new class based on pirate theme. His most important mechanic are Weapons. Other mechanics are: Cannonballs, Resistance, Gold scaling cards and Debuff cleansing.
 
+<a id="the_gatherer"/>
+=== The Gatherer ===
+https://github.com/Celicath/GathererMod/releases
+
+GathererMod adds a new character for Slay The Spire, The Gatherer. Completed version will have 75 cards and ~8 relics.
+
+The Gatherer is a new class, focuses on potions. She has a potion sack which holds 3 weaker version of potions, which can be used only during the combat. Use potions wisely, or take advantage of other mechanics like on-obtain effect cards to climb the spire.
+
 == Cards/Relics ==
 <a id="replay_the_spire"/>
 === Replay The Spire ===
