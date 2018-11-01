@@ -20,6 +20,8 @@ A small collection of common keywords and mechanics so each mod doesn't have to 
 === The Seeker ===
 https://github.com/gskleres/FruityMod-StS/releases
 
+EDIT: Maintained here until original mod author resumes work) https://github.com/Residualshade/FruityMod-StS/releases
+
 Fruity Mod for Slay the Spire adds an entirely new character class, The Seeker, and a new set of 75 cards for him to use. The Seeker is a purple colored combination mage/astronomer that uses power from the Astral Plane to cast his spells upon himself and his enemies.
 
 <a id="the_valiant"/>
