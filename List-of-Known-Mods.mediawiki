@@ -240,9 +240,6 @@ https://github.com/yhrcyt/StS-AscensionMinusMod/releases
 Adds negative levels of ascension to Slay The Spire, as well as a new custom modifier called "Blightless" that makes you immune to blights.
 Not yet compatible with Ascension Plus.
 
-=== Conspire ===
-https://github.com/twanvl/sts-conspire/releases
-
 <a id="default_mod_base"/>
 === Default Mod Base ===
 https://github.com/Gremious/StS-DefaultModBase/releases
