@@ -126,6 +126,12 @@ A heavily armored brute, as adept at dealing fearsome blows as he is at taking t
 His reckless temperament causes him to act without fear of consequences. <br/>
 Themes: Plated Armor, Strength, Draw-Reduction, Negative Dexterity, Confusion, Overflow (Unique end-of-turn effects while the card is in hand).
 
+<a id="the_necromancer"/>
+=== The Necromancer ===
+https://github.com/ShikiSeiren/NecroMod/releases
+
+EDIT: Maintained here until original mod author resumes work) https://github.com/Residualshade/Sts-NecromancerMod/releases
+
 == Cards/Relics ==
 <a id="replay_the_spire"/>
 === Replay The Spire ===
@@ -264,9 +270,6 @@ Mods that are no longer maintained and no longer work.
 https://github.com/GraysonnG/BlackMageMod/releases
 
 A character based on the Final Fantasy XIV Black Mage, for now there are not many cards, but it is planned for there to be plenty of cards to choose from, custom ? events and some unique mechanics.
-
-=== Necromancer ===
-https://github.com/ShikiSeiren/NecroMod/releases
 
 <a id="the_marksman"/>
 === The Marksman ===
