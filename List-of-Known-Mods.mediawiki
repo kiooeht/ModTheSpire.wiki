@@ -132,6 +132,15 @@ https://github.com/ShikiSeiren/NecroMod/releases
 
 EDIT: Maintained here until original mod author resumes work) https://github.com/Residualshade/Sts-NecromancerMod/releases
 
+<a id="the_marksman"/>
+=== The Marksman ===
+https://github.com/Villfuk02/The-Marksman/releases
+
+EDIT: Maintained here until original mod author resumes work) https://github.com/Residualshade/Sts-MarksmanMod/releases
+
+This mod add new character called The Marksman with new mechanics like Critical hits and Burning. Also changes Burns to light you on fire and adds a new shared relic: Scales Of Injustice.
+You can discuss and report bugs on the official discord server: https://discord.gg/XRveS4P
+
 == Cards/Relics ==
 <a id="replay_the_spire"/>
 === Replay The Spire ===
@@ -270,13 +279,6 @@ Mods that are no longer maintained and no longer work.
 https://github.com/GraysonnG/BlackMageMod/releases
 
 A character based on the Final Fantasy XIV Black Mage, for now there are not many cards, but it is planned for there to be plenty of cards to choose from, custom ? events and some unique mechanics.
-
-<a id="the_marksman"/>
-=== The Marksman ===
-https://github.com/Villfuk02/The-Marksman/releases
-
-This mod add new character called The Marksman with new mechanics like Critical hits and Burning. Also changes Burns to light you on fire and adds a new shared relic: Scales Of Injustice.
-You can discuss and report bugs on the official discord server: https://discord.gg/XRveS4P
 
 <a id="hybrid_character"/>
 === Hybrid Character ===
