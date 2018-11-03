@@ -116,6 +116,16 @@ GathererMod adds a new character for Slay The Spire, The Gatherer. Completed ver
 
 The Gatherer is a new class, focuses on potions. She has a potion sack which holds 3 weaker version of potions, which can be used only during the combat. Use potions wisely, or take advantage of other mechanics like on-obtain effect cards to climb the spire.
 
+<a id="the_juggernaut"/>
+=== Juggernaut ===
+https://github.com/Paltorz/JuggerMod/releases
+
+EDIT: Maintained here until original mod author resumes work) https://github.com/Residualshade/Sts-JuggernautMod/releases
+
+A heavily armored brute, as adept at dealing fearsome blows as he is at taking them. <br/>
+His reckless temperament causes him to act without fear of consequences. <br/>
+Themes: Plated Armor, Strength, Draw-Reduction, Negative Dexterity, Confusion, Overflow (Unique end-of-turn effects while the card is in hand).
+
 == Cards/Relics ==
 <a id="replay_the_spire"/>
 === Replay The Spire ===
@@ -257,13 +267,6 @@ A character based on the Final Fantasy XIV Black Mage, for now there are not man
 
 === Necromancer ===
 https://github.com/ShikiSeiren/NecroMod/releases
-
-=== Juggernaut ===
-https://github.com/Paltorz/JuggerMod/releases
-
-A heavily armored brute, as adept at dealing fearsome blows as he is at taking them. <br/>
-His reckless temperament causes him to act without fear of consequences. <br/>
-Themes: Plated Armor, Strength, Draw-Reduction, Negative Dexterity, Confusion, Overflow (Unique end-of-turn effects while the card is in hand).
 
 <a id="the_marksman"/>
 === The Marksman ===
