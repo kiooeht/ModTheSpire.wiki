@@ -117,7 +117,7 @@ GathererMod adds a new character for Slay The Spire, The Gatherer. Completed ver
 The Gatherer is a new class, focuses on potions. She has a potion sack which holds 3 weaker version of potions, which can be used only during the combat. Use potions wisely, or take advantage of other mechanics like on-obtain effect cards to climb the spire.
 
 <a id="the_juggernaut"/>
-=== Juggernaut ===
+=== The Juggernaut ===
 https://github.com/Paltorz/JuggerMod/releases
 
 EDIT: Maintained here until original mod author resumes work) https://github.com/Residualshade/Sts-JuggernautMod/releases
