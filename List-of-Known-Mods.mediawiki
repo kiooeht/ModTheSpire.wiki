@@ -54,6 +54,8 @@ The Mad Scientist uses small trinkets and powerful attacks that need Fuel. There
 === The Servant ===
 https://github.com/lionpkqq/StS-BlackRuseMod/releases
 
+EDIT: Maintained here until original mod author resumes work) https://github.com/Residualshade/Sts-ServantMod/releases
+
 The Servant is inspired by Sakuya Izayoi (十六夜 咲夜), a female character appears in Touhou games. She is able to control the flow of time and uses throwing-knives as her primary weapons.
 
 === Yuyuko ===
