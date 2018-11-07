@@ -159,10 +159,10 @@ https://github.com/kiooeht/Hubris/releases
 
 A content expansion mod that adds new cards, curses, relics, events, and bosses.
 
-=== Blakkmod ===
-https://github.com/blakkthunderr/Blakkmod/releases
+=== Blakkmodd ===
+https://github.com/blakkthunderr/Blakkmodd/releases
 
-A mod that contains relics, bosses, cards, and more. Focused on not being too game-breaking or unbalanced.
+A mod that contains relics, monsters, cards, and a new character. (The Blakk Knight.)
 
 === Conspire ===
 https://github.com/twanvl/sts-conspire/releases
