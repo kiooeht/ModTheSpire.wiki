@@ -143,6 +143,17 @@ EDIT: Maintained here until original mod author resumes work) https://github.com
 This mod add new character called The Marksman with new mechanics like Critical hits and Burning. Also changes Burns to light you on fire and adds a new shared relic: Scales Of Injustice.
 You can discuss and report bugs on the official discord server: https://discord.gg/XRveS4P
 
+<a id="the_glutton"/>
+=== The Glutton===
+https://github.com/HypoSoc/GluttonMod/releases
+
+GluttonMod adds a new character for Slay The Spire, The Glutton. The completed version will have 75 cards and 11 relics.
+
+The Glutton is a insatiable being, eternally wandering the spire in search of its next meal. It specializes in its own suffering, burdened by cards that afflict the user with pain and injury, as well as those that greatly benefit from such. The Glutton has a limited number of defensive abilities compared to other classes, but makes up for it with a greater ability to heal and raise its own Maximum HP.
+
+The Glutton has themes of self-inflicted damage, exhausting cards, self-inflicted debuffs, as well as using gold as a resource in combat.
+
+
 == Cards/Relics ==
 <a id="replay_the_spire"/>
 === Replay The Spire ===
