@@ -153,6 +153,15 @@ The Glutton is a insatiable being, eternally wandering the spire in search of it
 
 The Glutton has themes of self-inflicted damage, exhausting cards, self-inflicted debuffs, as well as using gold as a resource in combat.
 
+<a id="the_sage"/>
+=== The Sage ===
+https://github.com/jonasdasdefekte/The-Sage/releases
+
+A mechanic who studied about the cult of a blue bird. She learned flying a carpet and brewing potions in order to stop its rise.
+
+Main Themes of this character are the ability to fly (almost like Byrds do, just on a carpet) and the ability to brew potions over time. Also adds potions, relics and an event to the game. DEU localization planned since this is made by two Germans.
+
+
 
 == Cards/Relics ==
 <a id="replay_the_spire"/>
