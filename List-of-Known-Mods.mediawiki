@@ -106,7 +106,7 @@ This mod is currently alpha. It already added 75 cards and 1 starting relic, but
 === The Blackbeard ===
 https://github.com/JohnnyBazooka89/StSModTheBlackbeard/releases
 
-Adds a new character for Slay The Spire, named The Blackbeard, with 75 new cards and 5 new relics. 
+Adds a new character for Slay The Spire, named The Blackbeard, with 75 new cards and 12 new relics. 
 
 The Blackbeard is a new class based on pirate theme. His most important mechanic are Weapons. Other mechanics are: Cannonballs, Resistance, Gold scaling cards and Debuff cleansing.
 
