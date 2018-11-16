@@ -94,6 +94,28 @@ java.lang.reflect.InvocationTargetException
 Make sure BaseMod is the first mod in the modlist for ModTheSpire, like so:
 [[https://i.imgur.com/TkcKdi8.jpg]]
 
+== OpenGL is not supported by the video driver ==
+
+If you encounter this crash after clicking the Play button
+```
+Exception in thread "LWJGL Application" com.badlogic.gdx.utils.GdxRuntimeException: OpenGL is not supported by the video driver.
+    at com.badlogic.gdx.backends.lwjgl.LwjglGraphics.createDisplayPixelFormat(LwjglGraphics.java:322)
+    at com.badlogic.gdx.backends.lwjgl.LwjglGraphics.setupDisplay(LwjglGraphics.java:216)
+    at com.badlogic.gdx.backends.lwjgl.LwjglApplication.mainLoop(LwjglApplication.java:144)
+    at com.badlogic.gdx.backends.lwjgl.LwjglApplication$1.run(LwjglApplication.java:126)
+Caused by: org.lwjgl.LWJGLException: Pixel format not accelerated
+    at org.lwjgl.opengl.WindowsPeerInfo.nChoosePixelFormat(Native Method)
+    at org.lwjgl.opengl.WindowsPeerInfo.choosePixelFormat(WindowsPeerInfo.java:52)
+    at org.lwjgl.opengl.WindowsDisplay.createWindow(WindowsDisplay.java:253)
+    at org.lwjgl.opengl.Display.createWindow(Display.java:306)
+    at org.lwjgl.opengl.Display.create(Display.java:848)
+    at org.lwjgl.opengl.Display.create(Display.java:757)
+    at com.badlogic.gdx.backends.lwjgl.LwjglGraphics.createDisplayPixelFormat(LwjglGraphics.java:314)
+    ... 3 more
+```
+
+See [[this issue|https://github.com/kiooeht/ModTheSpire/issues/50#issuecomment-439233888]] for a solution to this.
+
 = Developing Mods =
 
 This is a troubleshooting guide to help solve some of the most common issues when developing your first mod. If you are not developing a mod and are simply trying to play Slay the Spire with mods, read the ''Playing With Mods'' section above.
