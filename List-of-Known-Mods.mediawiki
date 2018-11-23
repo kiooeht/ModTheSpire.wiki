@@ -161,6 +161,11 @@ A mechanic who studied about the cult of a blue bird. She learned flying a carpe
 
 Main Themes of this character are the ability to fly (almost like Byrds do, just on a carpet) and the ability to brew potions over time. Also adds potions, relics and an event to the game. DEU localization planned since this is made by two Germans.
 
+<a id="Yuri"/>
+=== Yuri ===
+https://github.com/DokiDokiTulpaClub/YuriMod/releases
+
+Adds Yuri into the game, featuring 50+ new cards, 8 relics and a few nasty surprises. May contain disturbing content, which can be turned off in the settings.
 
 
 == Cards/Relics ==
