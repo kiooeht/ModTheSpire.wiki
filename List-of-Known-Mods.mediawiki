@@ -165,6 +165,16 @@ https://github.com/DokiDokiTulpaClub/YuriMod/releases
 
 Adds Yuri into the game, featuring 50+ new cards, 8 relics and a few nasty surprises. May contain disturbing content, which can be turned off in the settings.
 
+<a id="Slimebound"/>
+=== The Slimebound ===
+https://github.com/mikemayhemdev/SlimeboundMod/releases/
+
+Adds a new playable enemy character: The Slimebound.
+
+The Slimebound adds over 90 cards (not all in its card pool), 8 new character-specific Relics, 1 new Potion, and has a couple secrets to discover.  Split yourself into smaller slimes with their own attacks, goop and lick your enemies, and be inspired by the other bosses of the Spire.
+
+The Slimebound attempts to stay within the bounds of vanilla STS character design while still pushing new mechanics.
+
 
 == Cards/Relics ==
 <a id="replay_the_spire"/>
