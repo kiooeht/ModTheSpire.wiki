@@ -173,7 +173,7 @@ NOTE: Any downloads prior to 12/4 did not have proper auto-updating set up.  Dow
 
 Adds a new playable enemy character: The Slimebound.
 
-The Slimebound adds over 90 cards (not all in its card pool), 8 new character-specific Relics, 1 new Potion, and has a couple secrets to discover.  Split yourself into smaller slimes with their own attacks, goop and lick your enemies, and be inspired by the other bosses of the Spire.
+The Slimebound adds over 90 cards (not all in its card pool), 8 new character-specific Relics, 1 new Potion, and has a couple secrets to discover.  As a slime monster, split into smaller slimes with their own attacks, goop down enemies with a Slimed mechanic, keep enemies debuffed with Licks, and more.
 
 The Slimebound attempts to stay within the bounds of vanilla STS character design while still pushing new mechanics.
 
