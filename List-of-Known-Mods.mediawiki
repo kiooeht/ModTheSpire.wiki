@@ -224,10 +224,10 @@ https://github.com/ReinaSHSL/StS-RNG/releases/tag/v1
 
 Adds the Random Nob Generator as a Boss Relic. Gain 2 Energy at the start of every combat but 30% of the time a Gremlin Nob will appear.
 
-=== Strawberry Cards ===
-https://github.com/BDWSSBB/StS-Strawberry-Cards/releases
+=== Strawberry Spire ===
+https://github.com/BDWSSBB/StS-Strawberry-Spire/releases
 
-Some extra cards for the vanilla characters to play around with.
+Some extra content to play around with. Mostly a vanilla+ mod, but can fit anywhere.
 
 == Other ==
 <a id="beta_mode"/>
