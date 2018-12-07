@@ -66,7 +66,7 @@ https://github.com/lf201014/STS_ThMod_MRS/releases
 === The Mystic ===
 https://github.com/JohnnyDevo/The-Mystic-Project/releases
 
-Adds a new character: The Mystic, A master of two opposed styles. Along with a full complement of 75 colored cards and 6 related special rarity colorless cards. The cards are split by keywords and often have bonuses for playing a card of the other type, rewarding diverse deck-building.
+Adds a new character: The Mystic, A master of two opposed styles. Along with a full complement of 75 colored cards and 6 related special rarity colorless cards. The cards are split by two new sub-types and often have bonuses for playing a card of the other type, rewarding diverse deck-building.
 
 === Yohane ===
 https://reinashsl.github.io/
