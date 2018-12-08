@@ -153,11 +153,11 @@ The Glutton has themes of self-inflicted damage, exhausting cards, self-inflicte
 
 <a id="the_sage"/>
 === The Sage ===
-https://github.com/jonasdasdefekte/The-Sage/releases
+https://github.com/jonasdasdefekte/The-Sage
 
 A mechanic who studied about the cult of a blue bird. She learned flying a carpet and brewing potions in order to stop its rise.
 
-Main Themes of this character are the ability to fly (almost like Byrds do, just on a carpet) and the ability to brew potions over time. Also adds potions, relics and an event to the game. DEU localization planned since this is made by two Germans.
+Main Themes of this character are the ability to fly (almost like Byrds do, just on a carpet) and the ability to brew potions over time. Also adds potions, relics and an event to the game. Can be played in ENG and DEU because this is made by two Germans.
 
 <a id="Yuri"/>
 === Yuri ===
