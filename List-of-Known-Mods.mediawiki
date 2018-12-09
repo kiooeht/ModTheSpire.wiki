@@ -179,6 +179,11 @@ The Slimebound adds over 90 cards (not all in its card pool), 8 new character-sp
 
 The Slimebound attempts to stay within the bounds of vanilla STS character design while still pushing new mechanics.
 
+<a id="The Jester"/>
+=== The Jester ===
+https://github.com/mezzoEmrys/TheJester/releases
+
+The Jester adds a new character with a starter relic who uses all cards in the game, including those from other mods you may have installed. A good character when you want a little chaos, chaos.
 
 == Cards/Relics ==
 <a id="replay_the_spire"/>
