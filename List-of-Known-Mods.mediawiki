@@ -147,7 +147,7 @@ You can discuss and report bugs on the official discord server: https://discord.
 === The Glutton===
 https://github.com/HypoSoc/GluttonMod/releases
 
-GluttonMod adds a new character for Slay The Spire, The Glutton. The completed version will have 75 cards and 11 relics.
+GluttonMod adds a new character for Slay The Spire, The Glutton. It has 75 cards and 11 relics.
 
 The Glutton is a insatiable being, eternally wandering the spire in search of its next meal. It specializes in its own suffering, burdened by cards that afflict the user with pain and injury, as well as those that greatly benefit from such. The Glutton has a limited number of defensive abilities compared to other classes, but makes up for it with a greater ability to heal and raise its own Maximum HP.
 
@@ -184,6 +184,16 @@ The Slimebound attempts to stay within the bounds of vanilla STS character desig
 https://github.com/mezzoEmrys/TheJester/releases
 
 The Jester adds a new character with a starter relic who uses all cards in the game, including those from other mods you may have installed. A good character when you want a little chaos, chaos.
+
+<a id="the_clockwork"/>
+=== The Clockwork===
+https://github.com/HypoSoc/ClockworkMod/releases
+
+ClockworkMod adds a new character for Slay The Spire, The Clockwork. The completed version will have 81 cards and 13 relics.
+
+The Clockwork is a curious being, obsessed with upgrading its own body in any manner that it can. It is a being of momentum, starting weak, but gaining power over the course of a fight, and over the course of its ascent of the Spire. The Clockwork possesses a number of cards that permanently improve its ability to fight, if you can find the time in combat to safely do so.
+
+The Clockwork has themes of making its own cards during combat (temporarily or permanently), drawing cards, giving itself breathing room to setup, as well as permanently acquiring relics during combat.
 
 == Cards/Relics ==
 <a id="replay_the_spire"/>
