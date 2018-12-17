@@ -246,6 +246,11 @@ https://github.com/BDWSSBB/StS-Strawberry-Spire/releases
 
 Some extra content to play around with. Mostly a vanilla+ mod, but can fit anywhere.
 
+=== Jedi Mod ===
+https://github.com/Jedi515/sts-jedi/releases
+
+New cards, relics, potions and events.
+
 == Other ==
 <a id="beta_mode"/>
 === Beta Mode ===
