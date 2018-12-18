@@ -341,6 +341,13 @@ https://github.com/Gremious/StS-DefaultModBase/releases
 
 A default "clean and over-commented" slate for starting a mod. All you have to do is rename! Mostly recommended for beginners to modding to go through alongside the wiki if code from other mods is too complicated to understand. 
 Add 1 character (the Default) with a minimal functioning set of cards (1 of each type and rarity), a relic, custom animations, etc.
+
+<a id="ALWAYS"/>
+=== ALWAYS WHALE ===
+https://github.com/ReinaSHSL/ALWAYSWHALE/releases/tag/v0.0.1
+
+Makes every ? Room a Neow Room because why not.
+
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
 
