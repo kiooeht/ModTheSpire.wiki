@@ -360,6 +360,11 @@ https://github.com/ReinaSHSL/HighlightPaths/releases/
 
 Allows you to right click on the map to highlight the hovered room.
 
+<a id="Keys in Custom Mode">
+===CustomActIVMod===
+https://github.com/Ellisande/sts-custom-act-iv-mod
+
+
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
 
