@@ -354,6 +354,12 @@ https://github.com/ReinaSHSL/ALWAYSWHALE/releases/
 
 Makes every ? Room a Neow Room because why not.
 
+<a id="Highlight"/>
+=== Highlight Path ===
+https://github.com/ReinaSHSL/HighlightPaths/releases/
+
+Allows you to right click on the map to highlight the hovered room.
+
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
 
