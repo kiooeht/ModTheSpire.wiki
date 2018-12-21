@@ -350,7 +350,7 @@ Add 1 character (the Default) with a minimal functioning set of cards (1 of each
 
 <a id="ALWAYS"/>
 === ALWAYS WHALE ===
-https://github.com/ReinaSHSL/ALWAYSWHALE/releases/tag/v0.0.1
+https://github.com/ReinaSHSL/ALWAYSWHALE/releases/
 
 Makes every ? Room a Neow Room because why not.
 
