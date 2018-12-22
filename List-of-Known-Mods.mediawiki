@@ -364,6 +364,11 @@ Allows you to right click on the map to highlight the hovered room.
 ===CustomActIVMod===
 https://github.com/Ellisande/sts-custom-act-iv-mod
 
+<a id="Aspiration">
+===Aspiration===
+https://github.com/erasels/Aspiration-StS
+
+A mod currently containing only one event.
 
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
