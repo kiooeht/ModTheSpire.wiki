@@ -69,7 +69,7 @@ https://github.com/JohnnyDevo/The-Mystic-Project/releases
 Adds a new character: The Mystic, A master of two opposed styles. Along with a full complement of 75 colored cards and 6 related special rarity colorless cards. The cards are split by two new sub-types and often have bonuses for playing a card of the other type, rewarding diverse deck-building.
 
 === Yohane ===
-https://reinashsl.github.io/
+https://github.com/ReinaSHSL/Yohane-/releases
 
 Note: Requires Friendly Minions to run (https://github.com/Kobting/STSFriendlyMinions/releases)
 
