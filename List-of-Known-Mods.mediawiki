@@ -368,7 +368,7 @@ https://github.com/Ellisande/sts-custom-act-iv-mod
 ===Aspiration===
 https://github.com/erasels/Aspiration-StS
 
-A mod currently containing only one event.
+A mod containing any small mod made by its author. Contains relics and events currently.
 
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
