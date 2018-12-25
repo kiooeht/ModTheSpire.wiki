@@ -255,7 +255,7 @@ New cards, relics, potions and events.
 === Rat Mod ===
 https://github.com/RattusInVitaReali/RatMod/releases
 
-Adds 6 new cards for the Silent, as well as a new keyword: Combo.
+New cards and mechanics.
 
 == Other ==
 <a id="beta_mode"/>
