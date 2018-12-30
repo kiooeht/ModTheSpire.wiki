@@ -255,11 +255,23 @@ https://github.com/RattusInVitaReali/RatMod/releases
 
 New cards and mechanics.
 
-<a id="Aspiration">
+<a id="Aspiration"/>
 === Aspiration ===
 https://github.com/erasels/Aspiration-StS
 
 A mod containing any small mod made by its author. Contains relics and events currently.
+
+<a id="Clawfect"/>
+=== Clawfect ===
+https://github.com/Pandatron76/StsMod_Clawfect/releases
+
+Replaces a number of Defect's attack cards with Claw variations which scale any 'Claw' card. For example instead of having 'Cold Snap' there is 'Claw Snap'.
+
+<a id="Gremlin's Dice"/>
+=== Gremlin's Dice ===
+https://github.com/Pandatron76/StsMod_Clawfect/releases
+
+Replaces the starting relic with the Gremlin's Dice. A six sided dice which is rolled at the end of each combat and invokes a random effect.
 
 == Other ==
 <a id="beta_mode"/>
