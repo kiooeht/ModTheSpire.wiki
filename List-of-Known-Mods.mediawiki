@@ -269,7 +269,7 @@ Replaces a number of Defect's attack cards with Claw variations which scale any 
 
 <a id="Gremlin's Dice"/>
 === Gremlin's Dice ===
-https://github.com/Pandatron76/StsMod_GremlinsDice
+https://github.com/Pandatron76/StsMod_GremlinsDice/releases
 
 Replaces the starting relic with the Gremlin's Dice. A six sided dice which is rolled at the end of each combat and invokes a random effect.
 
