@@ -380,6 +380,13 @@ Allows you to right click on the map to highlight the hovered room.
 ===CustomActIVMod===
 https://github.com/Ellisande/sts-custom-act-iv-mod
 
+<a id="Slay the Streamer"/>
+===Slay the Streamer===
+https://github.com/Tempus/SlayTheStreamer/releases/
+
+An extension for Twitch Integration. Converts the base game to 'Slay the Streamer', a mode where the streamer gets a sealed deck to start, and chat plays the role of the enemy and tries to actively make the deck worse to cause the streamer to lose. Features voting on Neow, voting on the Act Boss, monsters are named after chat, and chat monsters can speak through the game when alive.
+
+
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
 
