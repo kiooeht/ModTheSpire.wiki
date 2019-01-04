@@ -1,3 +1,9 @@
+'''THIS LIST IS NOW OUT OF DATE'''
+
+As of January 3rd, 2019, Slay the Spire mods can now be officially found on the [https://steamcommunity.com/app/646570/workshop/ Steam Workshop].
+
+If you can't find a mod on the Workshop, but it is on this list, you may still download it of this list and play with it. Download the mod and place it in the `mods` directory as outlined in steps 4 and 5 of [https://github.com/kiooeht/ModTheSpire/wiki#playing-mods Playing Mods].
+
 == API Mods ==
 === BaseMod ===
 https://github.com/daviscook477/BaseMod/releases
