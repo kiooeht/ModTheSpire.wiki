@@ -199,6 +199,14 @@ The Clockwork is a curious being, obsessed with upgrading its own body in any ma
 
 The Clockwork has themes of making its own cards during combat (temporarily or permanently), drawing cards, giving itself breathing room to setup, as well as permanently acquiring relics during combat.
 
+<a id="snecko"/>
+=== The Perplexing (Playable Snecko) ===
+https://github.com/mikemayhemdev/Snecko_Mod/releases
+
+Adds a playable Snecko to the game, who must contend with random cards AND random costs, but can manipulate the randomness to lean it into the Snecko's favor.
+
+DISCLAIMER - This is a one-day meme mod.  If anyone is interested in continuing it, I leave it open.
+
 == Cards/Relics ==
 <a id="replay_the_spire"/>
 === Replay The Spire ===
