@@ -205,6 +205,13 @@ Adds a playable Snecko to the game, who must contend with random cards AND rando
 
 DISCLAIMER - This is a one-day meme mod.  If anyone is interested in continuing it, I leave it open.
 
+=== The Administrix ===
+https://github.com/regret-index/Administrix-Mod/releases
+
+The Administrix, the lich princess of the rising sun, is inspired by Toyosatomimi no Miko (豊聡耳 神子), a character from the Touhou Project series. Her design goals focus on consistency and coherency, with decently reliable representation and support for multiple interwoven deck archetypes. Themes include duality, synergy, and deck manipulation: key mechanics include cards with effects on both drawing and discarding them, Artifact to grasp onto transient power or brush off toxic side-effects, and a manipulable duo of card fuel in Yin and Yang.
+
+Currently has 70/80 cards, 4/10 relics, and 1/2 potions completed.
+
 == Cards/Relics ==
 <a id="replay_the_spire"/>
 === Replay The Spire ===
