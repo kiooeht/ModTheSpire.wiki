@@ -4,7 +4,7 @@ To do so, start by making a [SpirePatch](https://github.com/kiooeht/ModTheSpire/
 
 ```Java
 @SpirePatch(
-        cls="com.megacrit.cardcrawl.cards.AbstractCard",
+        cls=AbstractCard.class,
         method=SpirePatch.CLASS
 )
 public class ExampleField
