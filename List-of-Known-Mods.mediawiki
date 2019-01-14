@@ -248,11 +248,6 @@ A small pack of 12~ relics, a few colorless cards, and a few curses.
 === Custom Cards ===
 https://github.com/twanvl/sts-custom-cards/releases
 
-<a id="lotus_cards"/>
-=== Lotus Cards ===
-A mod for Slay the Spire which adds a new "Lotus Mark" archetype for The Silent.
-https://github.com/Gremious/StS-LotusCardsMod/releases
-
 === RNG ===
 https://github.com/ReinaSHSL/StS-RNG/releases/tag/v1
 
@@ -408,6 +403,11 @@ An extension for Twitch Integration. Converts the base game to 'Slay the Streame
 
 == Outdated Mods ==
 Mods that are no longer maintained and no longer work.
+
+<a id="lotus_cards"/>
+=== Lotus Cards ===
+A mod for Slay the Spire which adds a new "Lotus Mark" archetype for The Silent.
+https://github.com/Gremious/StS-LotusCardsMod/releases
 
 <a id="black_mage"/>
 === Black Mage ===
