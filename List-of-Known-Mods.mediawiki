@@ -287,6 +287,12 @@ https://github.com/Pandatron76/StsMod_GremlinsDice/releases
 
 Replaces the starting relic with the Gremlin's Dice. A six sided dice which is rolled at the end of each combat and invokes a random effect.
 
+<a id="Energized Spire"/>
+=== Energized Spire ===
+https://github.com/JohnnyBazooka89/StSModEnergizedSpire
+
+This is a content mod for Slay the Spire that adds a lot of new Energy relics to the boss relic pool! Every single relic added by this mod adds 1 Energy at the start of your turn and has a negative effect similar to how base game Energy relics work. Currently there are 8 new relics developed: 1 for each base character, and 5 relics for all characters. More relics will be added continually.
+
 == Other ==
 <a id="beta_mode"/>
 === Beta Mode ===
