@@ -39,7 +39,7 @@ public static void [PatchMethod]([InstanceType] __instance, [parameters]...) { .
 		int.class
 	}
 )
-public static class ExamplePatch
+public class ExamplePatch
 {
 	...
 }
