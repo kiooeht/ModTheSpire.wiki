@@ -196,8 +196,7 @@ public class PostRenderHook {
       // of matcher that matches a method call based on the type of the calling
       // object and the name of the method being called. Here you can see that
       // we're expecting the `end` method to be called on a `SpireBatch`
-      Matcher finalMatcher = new Matcher.MethodCallMatcher(
-          "com.badlogic.gdx.graphics.g2d.SpriteBatch", "end");
+      Matcher finalMatcher = new Matcher.MethodCallMatcher(SpireBatch.class, "end");
 
       // the `new ArrayList<Matcher>()` specifies the prerequisites before the line can be matched -
       // the LineFinder will search for all the prerequisites in order before it will match the finalMatcher -
