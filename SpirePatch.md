@@ -91,6 +91,9 @@ public static ArrayList<String> Postfix(ArrayList<String> __result, Ironclad __i
 public static void Foobar(Ironclad __instance)
 ```
 
+#### Features
+* [@ByRef](https://github.com/kiooeht/ModTheSpire/wiki/@ByRef)
+
 ## Insert
 
 Insert patching inserts a call to your `Insert` method in middle of the method you are patching. An `Insert` method must be accompanied by the @SpireInsertPatch.
