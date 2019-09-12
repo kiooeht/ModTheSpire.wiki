@@ -1,7 +1,6 @@
 ByRef allows you to receive parameters to your patch method by-reference. ByRef parameters are encapsulated inside a single element array.
 
-* ByRef works on [Prefix](SpirePatch#prefix) and [Insert](SpirePatch#insert) patches.
-* ByRef only works on [Insert](SpirePatch#insert) patches on captured local variables, not patched method parameters.
+* ByRef works on [Prefix](SpirePatch#prefix), [Insert](SpirePatch#insert), and [Postfix](SpirePatch#postfix) patches.
 
 ```Java
 // Parameter i is of type int, when using @ByRef, it is passed as int[]
