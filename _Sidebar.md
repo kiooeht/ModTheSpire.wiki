@@ -10,6 +10,7 @@
   * [SpireOverride](SpireOverride)
   * [PatchingException](PatchingException)
 * [SpireInitializer](SpireInitializer)
+* [SpireSideload](SpireSideload)
 * [SpireEnum](SpireEnum)
 * [SpireConfig](SpireConfig)
 * [Out Jar](Out-Jar)
