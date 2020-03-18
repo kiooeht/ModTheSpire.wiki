@@ -2,7 +2,7 @@
 
 * **Windows:** `%LOCALAPPDATA%\ModTheSpire\`
 * **Linux:** `~/.config/ModTheSpire/`
-* **Mac:** `/Users/<username>/ModTheSpire/`
+* **Mac:** `~/Library/Preferences/ModTheSpire/`
 
 The two parameters for the `SpireConfig` constructor are
 * **Mod Name**: This is your mod's name, a subdirectory with this name will be created in the ModTheSpire directory and your config files will be stored in it.
