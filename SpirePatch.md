@@ -228,6 +228,14 @@ public static ExprEditor Instrument()
 		...
 	};
 }
+// or
+@SpireInstrumentPatch
+public static ExprEditor Foobar()
+{
+	return new ExprEditor() {
+		...
+	};
+}
 ```
 
 ## Replace
