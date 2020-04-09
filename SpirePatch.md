@@ -260,6 +260,11 @@ Raw patches give you access to the underlying Javassist API to make lower-level 
 Raw patches are passed the `CtBehavior` object for the method you're patching. It is then up to you to use the Javassist API to make any changes you want. Starting places to learn Javassist: [CtBehavior](https://jboss-javassist.github.io/javassist/html/javassist/CtBehavior.html) and [Javassist tutorial](https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html#alter).
 
 ```Java
+public static void Raw(CtBehavior ctMethodToPatch)
+{
+    ...
+}
+// or
 @SpireRawPatch
 public static void fooBar(CtBehavior ctMethodToPatch)
 {
