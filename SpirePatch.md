@@ -10,8 +10,8 @@ ModTheSpire currently supports the follow patch types:
 
 ## General Rules
 
-* A patch class must be a __public static__ class.
-* A patch method must be a __public static__ method.
+* If a patch class is a __nested__ class, it must be a __static__ class.
+* A patch method must be a __static__ method.
 * Use the `@SpirePatch` annotation on the patch class.
 * Patch methods are passed all the arguments of the original method as well as the instance if original method is not static (instance first, then parameters).
 
