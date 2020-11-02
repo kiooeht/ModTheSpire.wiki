@@ -70,6 +70,7 @@ public static void Foobar(Ironclad __instance)
 
 #### Features
 * [@ByRef](https://github.com/kiooeht/ModTheSpire/wiki/@ByRef)
+* [Private Field Captures](https://github.com/kiooeht/ModTheSpire/wiki/Private-Field-Captures)
 * [SpireReturn](https://github.com/kiooeht/ModTheSpire/wiki/SpireReturn)
 
 ## Postfix
@@ -93,6 +94,7 @@ public static void Foobar(Ironclad __instance)
 
 #### Features
 * [@ByRef](https://github.com/kiooeht/ModTheSpire/wiki/@ByRef)
+* [Private Field Captures](https://github.com/kiooeht/ModTheSpire/wiki/Private-Field-Captures)
 
 ## Insert
 
@@ -162,6 +164,7 @@ public static void Insert(Ironclad __instance, String param1, String param2, int
 
 #### Features
 * [@ByRef](https://github.com/kiooeht/ModTheSpire/wiki/@ByRef)
+* [Private Field Captures](https://github.com/kiooeht/ModTheSpire/wiki/Private-Field-Captures)
 * [SpireReturn](https://github.com/kiooeht/ModTheSpire/wiki/SpireReturn)
 
 ### Locator
