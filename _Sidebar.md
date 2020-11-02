@@ -4,6 +4,7 @@
 * [ModInfo](ModInfo)
 * [SpirePatch](SpirePatch)
   * [@ByRef](@ByRef)
+  * [Private Field Captures](https://github.com/kiooeht/ModTheSpire/wiki/Private-Field-Captures)
   * [SpireReturn](SpireReturn)
   * [Matcher](Matcher)
   * [SpireField](SpireField)
