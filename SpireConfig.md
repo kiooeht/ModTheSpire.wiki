@@ -17,7 +17,7 @@ config.save();
 You can also pass a `Properties` object to the `SpireConfig` constructor to provide it default values. Default values aren't save to file, but are used if a key hasn't been set yet.
 
 ```Java
-Properties default = new Properties();
+Properties defaults = new Properties();
 defaults.setProperty("bar", "asdf");
 SpireConfig config = new SpireConfig("MyMod", "config", defaults);
 System.out.println(config.getString("bar")); // Prints "asdf"
