@@ -11,6 +11,10 @@ public static void Prefix(@ByRef int[] i, float f)
 }
 ```
 
+
+***
+**This is outdated, the above will work with non-primitive types as well.**
+
 When using ByRef on a parameter of type `Object` that was not originally of type `Object`, you must use the `type` parameter to specify the original type of the parameter. The `type` string must be the fully qualified class name, unless it is from the `com.megacrit.cardcrawl` package, in which case you can leave off `com.megacrit.cardcrawl`.
 
 ```Java
