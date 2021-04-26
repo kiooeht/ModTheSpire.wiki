@@ -1,0 +1,8 @@
+ModTheSpire has some command line flags that exist to help mod creation. These can be used by launching ModTheSpire like this `java -jar ModTheSpire.jar --out-jar` or passed as program arguments if launched via an IDE.
+
+* `--out-jar` [See Out Jar](Out-Jar).
+* `--debug` Enables ModTheSpire's debug mode (also available as a checkbox in the launcher UI).
+* `--profile <name>` Selects the specified mod list.
+* `--skip-launcher` Skips the ModTheSpire launcher, immediately starting the game with the last selected mod list.
+  * When used with `--profile` immediately starts the game with the mod list provided by that flag.
+* `--skip-intro` Skips the game's intro splash screen, dropping you immediately at the main menu after loading.
