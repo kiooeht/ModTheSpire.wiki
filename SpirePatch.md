@@ -28,6 +28,11 @@ public static void [PatchMethod]([InstanceType] __instance, [parameters]...) { .
   * Use `SpirePatch.STATICINITIALIZER` to target a static initializer.
 * __paramtypez__ Defines the parameter types of the method to be patched (only necessary if multiple methods with the same name exist).
 * __paramtypes__ **(Old way)** Defines the parameter types of the method to be patched (only necessary if multiple methods with the same name exist). Type names must be complete class path and class name.
+* __requiredModId__ Defines a Mod ID for a mod that must be loaded for this patch to apply.
+  * Used for cross-mod patching.
+  * Will generate an error if the mod is loaded but the patch fails.
+* __optional__ When set to true, if the class+method to be patched does not exist (e.g. patching another mod that isn't loaded) the patch will be ignored.
+  * Will NOT generate an error if the patch fails.
 
 ```Java
 @SpirePatch(
