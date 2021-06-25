@@ -1,5 +1,7 @@
 SpirePatch allows mods to patch their own code into Slay The Spire. When loading a mod, ModTheSpire searches through every class in the mod for any that have the `SpirePatch` annotation. For each method you want to patch with your mod, you must create a new class and annotate it with `SpirePatch`.
 
+**There is also a newer [[SpirePatch2]], which changes how patch parameters are handled. You are advised to already know how SpirePatch works before reading up on SpirePatch2.**
+
 ModTheSpire currently supports the follow patch types:
 * [Prefix](#prefix)
 * [Postfix](#postfix)
