@@ -3,6 +3,7 @@
 * [Troubleshooting Guide](Troubleshooting)
 * [ModInfo](ModInfo)
 * [SpirePatch](SpirePatch)
+  * [SpirePatch2](SpirePatch2)
   * [@ByRef](@ByRef)
   * [Private Field Captures](https://github.com/kiooeht/ModTheSpire/wiki/Private-Field-Captures)
   * [SpireReturn](SpireReturn)
