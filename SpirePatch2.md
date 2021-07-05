@@ -8,6 +8,7 @@ This page does not cover how to use SpirePatch/SpirePatch2, it only covers the d
   * If the patch method has a parameter with the same as a parameter of the original method, that parameter will be passed the value of that original parameter.
   * If the original method is not static, the patch method may include a parameter with the name `__instance` to receive the instance.
 * Because parameters are matched by name, you may choose to exclude any parameters you do not with to use and those you do include may be in any order you wish.
+* **__args** By naming a parameter `__args` your patch will be passed all of the original parameters as an array. The type of the parameter is `Object[]`.
 
 ### Postfix
 
@@ -77,5 +78,14 @@ public static void Insert(String a, float q, @ByRef int[] foo)
 		foo[0] = 3;
 		System.out.println(a);
 	}
+}
+```
+
+### `__args` Example
+`__args` is an array of `Object`s containing all the original arguments in their original order. In this example, `__args` will be `[Integer, Float, String]` (the primitive types are boxed into their object types).
+```Java
+public static void Postfix(Foobar __instance, Object[] __args)
+{
+	//
 }
 ```
