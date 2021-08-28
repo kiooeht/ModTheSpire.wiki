@@ -11,11 +11,11 @@ public static SpireReturn<AbstractRelic> Prefix(String key)
 }
 ```
 
-To return early in a method that returns `void` simply use SpireReturn without a generic argument and return `null`.
+To return early in a method that returns `void` simply use `SpireReturn<Void>` and return without a parameter.
 ```Java
-public static SpireReturn Insert()
+public static SpireReturn<Void> Insert()
 {
-    return SpireReturn.Return(null);
+    return SpireReturn.Return();
 }
 ```
 
