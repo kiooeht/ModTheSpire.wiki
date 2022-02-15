@@ -5,4 +5,6 @@ ModTheSpire has some command line flags that exist to help mod creation. These c
 * `--profile <name>` Selects the specified mod list.
 * `--skip-launcher` Skips the ModTheSpire launcher, immediately starting the game with the last selected mod list.
   * When used with `--profile` immediately starts the game with the mod list provided by that flag.
+* `--mods <modIDs>` Skips the ModTheSpire launcher, immediately starting the game with the specified mods.
+  * `<modIDs>` is a comma-separated list of mod IDs and must include all dependencies (e.g. `--mods basemod,stslib,bard`).
 * `--skip-intro` Skips the game's intro splash screen, dropping you immediately at the main menu after loading.
