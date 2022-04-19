@@ -227,7 +227,7 @@ If you want to write your own line finders to find more specific scenarios, like
 ## Instrument
 
 Instrument patching is much more powerful that the previous types of patching, but also more complex. Instrument patching gives you more access to javassist's API, allowing you to alter code in the method you are patching. For example, removing or replacing all method calls inside the method you are patching. See the javassist tutorial and documentation:
-https://jboss-javassist.github.io/javassist/tutorial/tutorial2.html#alter
+https://www.javassist.org/tutorial/tutorial2.html#alter
 
 ```Java
 import org.javassist.expr.ExprEditor;
