@@ -230,7 +230,7 @@ Instrument patching is much more powerful that the previous types of patching, b
 https://www.javassist.org/tutorial/tutorial2.html#alter
 
 ```Java
-import org.javassist.expr.ExprEditor;
+import javassist.expr.ExprEditor;
 
 public static ExprEditor Instrument()
 {
