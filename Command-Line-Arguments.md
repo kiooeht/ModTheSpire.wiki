@@ -8,3 +8,5 @@ ModTheSpire has some command line flags that exist to help mod creation. These c
 * `--mods <modIDs>` Skips the ModTheSpire launcher, immediately starting the game with the specified mods.
   * `<modIDs>` is a comma-separated list of mod IDs and must include all dependencies (e.g. `--mods basemod,stslib,bard`).
 * `--skip-intro` Skips the game's intro splash screen, dropping you immediately at the main menu after loading.
+* `--close-when-finished` Closes ModTheSpire once it has finished running. Use with `--out-jar` to close ModTheSpire once Out-Jar has finished.
+* `--imgui` Enables LWJGL3 and Dear ImGui mode.
