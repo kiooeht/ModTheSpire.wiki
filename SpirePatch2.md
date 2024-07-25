@@ -57,7 +57,7 @@ public static void Postfix(int i, Foobar __instance, String s, String __result, 
 ```
 
 ### Private Field Captures
-Again, the parameters are out of order and some are missing (notably the instance parameter is missing). However we have also included the private variable `b` using [[Private Field Captures]], which may also appear in position in the parameter list.
+Again, the parameters are out of order and some are missing (notably the instance parameter is missing). However we have also included the private variable `b` using [[Private Field Captures]], which may also appear in any position in the parameter list.
 ```Java
 public static void Postfix(float f, boolean ___b, int i)
 {
