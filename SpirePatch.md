@@ -2,7 +2,7 @@ SpirePatch allows mods to patch their own code into Slay The Spire. When loading
 
 **There is also a newer [[SpirePatch2]], which changes how patch parameters are handled. You are advised to already know how SpirePatch works before reading up on SpirePatch2.**
 
-ModTheSpire currently supports the follow patch types:
+ModTheSpire currently supports the following patch types:
 * [Prefix](#prefix)
 * [Postfix](#postfix)
 * [Insert](#insert)
